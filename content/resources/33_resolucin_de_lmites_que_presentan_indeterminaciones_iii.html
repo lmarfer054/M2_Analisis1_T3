@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="es">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>3.3. Resolución de límites que presentan indeterminaciones III | MT2 - Tema 3.3: Límites y continuidad: Cálculo de límites. Indeterminaciones </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta name="author" content="IEDA" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe-jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body class="exe-web-site exe-auto-math" id="exe-node-24"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<header id="header" ><div id="headerContent">MT2 - Tema 3.3: Límites y continuidad: Cálculo de límites. Indeterminaciones</div></header>
+<nav id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Límites y continuidad: Cálculo de límites. Indeterminaciones</a></li>
+   <li><a href="1_lgebra_de_lmites.html" class="no-ch">1. Álgebra de límites</a></li>
+   <li><a href="2_propiedades_de_los_lmites.html" class="daddy">2. Propiedades de los límites</a>
+   <ul class="other-section">
+      <li><a href="ejercicios.html" class="no-ch">Ejercicios</a></li>
+   </ul>
+   </li>
+   <li class="current-page-parent"><a href="3__indeterminaciones.html" class="current-page-parent daddy">3.  Indeterminaciones</a>
+   <ul>
+      <li><a href="31_resolucin_de_lmites_que_presentan_indeterminaciones_i__left_dfrac00_right_.html" class="daddy">3.1. Resolución de límites que presentan indeterminaciones I \( \left( \dfrac{0}{0} \right) \)</a>
+      <ul class="other-section">
+         <li><a href="ejercicios0.html" class="no-ch">Ejercicios</a></li>
+      </ul>
+      </li>
+      <li><a href="32_resolucin_de_lmites_que_presentan_indeterminaciones_ii__left_dfracpminftypminfty_right_.html" class="daddy">3.2. Resolución de límites que presentan indeterminaciones II \( \left( \dfrac{\pm\infty}{\pm\infty} \right) \)</a>
+      <ul class="other-section">
+         <li><a href="ejercicios1.html" class="no-ch">Ejercicios</a></li>
+      </ul>
+      </li>
+      <li id="active"><a href="33_resolucin_de_lmites_que_presentan_indeterminaciones_iii.html" class="active daddy">3.3. Resolución de límites que presentan indeterminaciones III</a>
+      <ul>
+         <li><a href="ejercicios2.html" class="no-ch">Ejercicios</a></li>
+      </ul>
+      </li>
+   </ul>
+   </li>
+   <li><a href="4_especial_selectividad.html" class="no-ch">4. Especial Selectividad</a></li>
+</ul>
+</nav>
+<div id='topPagination'>
+<nav class="pagination noprt">
+<a href="ejercicios1.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="ejercicios2.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<div id="main-wrapper">
+<section id="main">
+<header id="nodeDecoration"><h1 id="nodeTitle">3.3. Resolución de límites que presentan indeterminaciones III</h1></header>
+<article class="iDevice_wrapper textIdevice" id="id36">
+<div class="iDevice emphasis0" >
+<div id="ta36_172_2" class="block iDevice_content">
+<div class="exe-text"><p>Si \(\displaystyle\lim_{x \to \infty}f(x)=\pm\infty\) y \(\displaystyle\lim_{x \to \infty}g(x)=\pm\infty\) ,  se tienen los siguientes resultados para el cociente de funciones:</p>
+<table border="0" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 3.6%;"></td>
+<td style="width: 96.4%;">
+<p style="text-align: left;">Si \(f(x)\) es un infinito de <strong>orden superior</strong> a \(g(x)\), \( \Rightarrow \displaystyle\lim_{x \to \infty}\dfrac{f(x)}{g(x)}=\pm\infty\)  </p>
+<p style="text-align: left;">Si \(f(x)\) es un infinito de <strong>orden inferior</strong> a \(g(x)\), \( \Rightarrow \displaystyle\lim_{x \to \infty}\dfrac{f(x)}{g(x)}=0\) </p>
+<p style="text-align: left;">Si \(f(x)\) es un infinito de <strong>igual orden</strong> a \(g(x)\), \(\Rightarrow \displaystyle\lim_{x \to \infty}\dfrac{f(x)}{g(x)}=c, \quad c\in\mathbb{R}-\{0\}\) </p>
+</td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+<h2 style="text-align: center;"><strong><span style="color: #008000;">Órdenes de infinitos </span></strong></h2>
+<table border="0" style="width: 100%;" cellpadding="10">
+<tbody>
+<tr>
+<td style="width: 100%; background-color: #e6f7d2;">
+<p><strong>Dadas dos potencias de x, la de mayor exponente es un infinito de orden superior.</strong></p>
+<p style="text-align: left;">     \(n&gt;k \Rightarrow \displaystyle\lim_{x \to{+}\infty}{\frac{x^n}{x^k}}=\displaystyle\lim_{x \to{+}\infty}{x^{n-k}}=+\infty\)</p>
+<p style="text-align: left;">     \(n&lt;k \Rightarrow \displaystyle\lim_{x \to{+}\infty}{\frac{x^n}{x^k}}=\displaystyle\lim_{x \to{+}\infty}{x^{n-k}}=0\)</p>
+<p style="text-align: left;">     \(\displaystyle\lim_{x \to{+}\infty}{\frac{ax^n}{bx^n}}=\displaystyle\lim_{x \to{+}\infty}{\frac{a}{b}}=\frac{a}{b}\)</p>
+</td>
+</tr>
+<tr>
+<td style="width: 100%; background-color: #cffffe;">
+<p><strong>Dadas dos funciones exponenciales de base mayor que 1, la de mayor base es un infinito de orden superior.</strong></p>
+<p>     \(a&gt;b&gt;1 \longrightarrow \displaystyle\lim_{x \to{+}\infty}{\frac{a^x}{b^x}}=+\infty\)</p>
+<p>     \(b&gt;a&gt;1 \longrightarrow \displaystyle\lim_{x \to{+}\infty}{\frac{a^x}{b^x}}=0\)</p>
+</td>
+</tr>
+<tr>
+<td style="width: 100%; background-color: #e6f7d2;">
+<p><strong>Cualquier función exponencial de base mayor que 1 es un infinito de orden superior a cualquier potencia de x.</strong></p>
+<p>     \(a&gt;1,  n\in\mathbb{N} \longrightarrow \displaystyle\lim_{x \to{+}\infty}{\frac{a^x}{x^n}}=+ \infty\)<br />     \(a&gt;1,  n\in\mathbb{N} \longrightarrow \displaystyle\lim_{x \to{+}\infty}{\frac{x^n}{a^x}}=0\)</p>
+</td>
+</tr>
+<tr>
+<td style="width: 100%; background-color: #cffffe;"><strong>Las potencias de x son infinitos de orden superior a las funciones logarítmicas.</strong></td>
+</tr>
+<tr>
+<td style="width: 100%; background-color: #e6f7d2;">
+<p><strong>Dos polinomios del mismo grado o dos exponenciales de la misma base son infinitos del mismo orden.</strong></p>
+</td>
+</tr>
+<tr>
+<td style="width: 100%;">
+<h1 style="text-align: center;"><span style="color: #ff0000;">\( ln(x) \ll x^k \ll e^x\)</span></h1>
+</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper CasestudyIdevice em_iDevice em_iDevice_casestudy" id="id135">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Ejemplo o ejercicio resuelto</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<section id="ta135_10" class="block iDevice_content">
+
+<p>
+Indica el límite, cuando <img src="exe-latex-math-4-7.gif"   />de las siguintes expresiones.
+</p>
+<p>
+1. <img src="exe-latex-math-7-7.gif"   />
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+2. <img src="exe-latex-math-12-1.gif"   /> 
+</p>
+
+</section>
+<section id="taquesQuestion0b135" class="block iDevice_content">
+
+
+</section>
+<form name="feedback-form-quesFeedback0b135" action="#" onsubmit="return false" class="feedback-form">
+<div class="block iDevice_buttons feedback-button js-required">
+<p><script type="text/javascript">var feedbackquesFeedback0b135text = "Mostrar retroalimentación";</script><input type="button" name="toggle-feedback-quesFeedback0b135" value="Mostrar retroalimentación" class="feedbackbutton feedback-toggler" /></p>
+</div>
+<section id="feedback-quesFeedback0b135" class="feedback js-feedback js-hidden">
+<h1 class="js-sr-av">Retroalimentación</h1>
+
+<p>
+Observemos el grado de  cada expresión algebraica.
+</p>
+<p>
+En el aparatado 1 obtenemos que  
+</p>
+<p>
+<img src="exe-latex-math-1-5.gif"   /> tiene grado dos  y <img src="exe-latex-math-2-4.gif"   /> tiene grado <img src="exe-latex-math-4-8.gif"   align="absmiddle" /> (lo obtenemos de convertir <img src="exe-latex-math-5-6.gif"   /> a <img src="exe-latex-math-8-5.gif"   />. Al ser mayor el primer grado, podemos decir que el límite de la función es <img src="exe-latex-math-12.gif"   />.
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+En el segundo caso, nos encontramos con una diferencia de dos funciones , donde el infinito de la segunda función, es de orden mayor que la primera, por lo que el límite indicado es <img src="exe-latex-math-1.gif"   />.
+</p>
+<p>
+&nbsp;
+</p>
+</section>
+</form>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper FreeTextIdevice" id="id136">
+<div class="iDevice emphasis0">
+<div id="ta136_1" class="block iDevice_content">
+<p>Ahora bien, <strong><span style="background-color: #ccffcc;">podemos encontrarnos con funciones que no sean polinomios ó funciones radicales</span></strong>. En ocasiones, deberemos calcular límites donde aparezcan fracciones algebraicas, como en el caso siguiente:</p>
+<div style="text-align: center;" align="left">\(\lim\limits_{x \to +\infty} \left( \dfrac{4x^2 - 2x - 1}{x+2} - 4x \right)\)</div>
+<div style="text-align: center;" align="left"></div>
+<div style="text-align: center;" align="left"></div>
+<div style="text-align: center;" align="left"></div>
+<p align="justify">Aquí nos encontramos con dos infinitos pero no sabemos cuál es mayor. Para determinar el límite de la función, <strong><span style="background-color: #ccffcc;">debemos realizar las operaciones algebraicas correspondientes</span></strong> para poder determinar el límite. Veamos este caso</p>
+<p align="justify" style="text-align: center;">\(\lim\limits_{x \to +\infty} \left( \dfrac{4x^2 - 2x - 1}{x+2} - 4x \right) = \lim\limits_{x \to +\infty} \left( \dfrac{4x^2 - 2x - 1 - 4x(x+2)}{x+2} \right) =\)</p>
+<p align="justify" style="text-align: center;">\(=\lim\limits_{x \to +\infty} \left( \dfrac{4x^2 - 2x - 1 - 4x^2 - 8x}{x+2} \right) = \lim\limits_{x \to +\infty} \left( \dfrac{-10x - 1}{x+2} \right) = -10\)</p>
+<p style="text-align: center;"></p>
+<div style="text-align: center;" align="center"></div>
+<p> </p>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper MultichoiceIdevice em_iDevice em_iDevice_question" id="id137">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">AV - Pregunta de Elección Múltiple</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<section class="question">
+<form name="multi-choice-form-137_2" action="#" onsubmit="return false" class="activity-form">
+<h1 class="js-sr-av">Pregunta</h1>
+<div id="taquestion137_2" class="block question iDevice_content">
+<p>Calcula el l&iacute;mite de la siguiente funci&oacute;n <img src="exe-latex-math-2-6.gif"   align="absmiddle" /></p>
+</div>
+<section class="iDevice_answers">
+<h1 class="js-sr-av">Respuestas</h1>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i137_5" class="sr-av"><a href="#answer-137_5">Opción 1</a></label><input type="radio" name="option137_2" id="i137_5" class="exe-radio-option exe-radio-option-0-4-137_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-137_5"><div id="taans137_5" class="block iDevice_content">
+<p>0</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i137_141" class="sr-av"><a href="#answer-137_141">Opción 2</a></label><input type="radio" name="option137_2" id="i137_141" class="exe-radio-option exe-radio-option-1-4-137_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-137_141"><div id="taans137_141" class="block iDevice_content">
+<p>-3</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i137_144" class="sr-av"><a href="#answer-137_144">Opción 3</a></label><input type="radio" name="option137_2" id="i137_144" class="exe-radio-option exe-radio-option-2-4-137_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-137_144"><div id="taans137_144" class="block iDevice_content">
+<p><img src="exe-latex-math-12.gif"   /></p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i137_147" class="sr-av"><a href="#answer-137_147">Opción 4</a></label><input type="radio" name="option137_2" id="i137_147" class="exe-radio-option exe-radio-option-3-4-137_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-137_147"><div id="taans137_147" class="block iDevice_content">
+<p><img src="exe-latex-math-1.gif"   /></p>
+</div>
+</div>
+</section>
+</section>
+<section class="iDevice_feedbacks js-feedback">
+<h1 class="js-sr-av">Retroalimentación</h1>
+<section id="sa0b137_2" class="feedback js-hidden">
+<div id="taf137_5" class=" iDevice_content">
+<p>&iexcl;&iexcl;Correcto!!</p>
+</div>
+</section>
+<section id="sa1b137_2" class="feedback js-hidden">
+<div id="taf137_141" class=" iDevice_content">
+<p>No es correcto.</p>
+</div>
+</section>
+<section id="sa2b137_2" class="feedback js-hidden">
+<div id="taf137_144" class=" iDevice_content">
+<p>Pi&eacute;nsalo mejor.</p>
+</div>
+</section>
+<section id="sa3b137_2" class="feedback js-hidden">
+<div id="taf137_147" class=" iDevice_content">
+<p>Pi&eacute;nsalo mejor.</p>
+</div>
+</section>
+</section>
+</form>
+<section class="iDevice_solution feedback js-hidden">
+<h1>Solución</h1>
+<ol>
+<li><a href="#answer-137_5">Opción correcta</a><span> (<a href="#sa0b137_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-137_141">Incorrecto</a><span> (<a href="#sa1b137_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-137_144">Incorrecto</a><span> (<a href="#sa2b137_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-137_147">Incorrecto</a><span> (<a href="#sa3b137_2">Retroalimentación</a>)</span></li>
+</ol>
+</section>
+</section>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper FreeTextIdevice" id="id138">
+<div class="iDevice emphasis0">
+<div id="ta138_1" class="block iDevice_content">
+<table border="0" style="height: 47px; width: 100%; background-color: #e6f7d2;" cellpadding="10">
+<tbody>
+<tr style="height: 47px;">
+<td style="width: 100%; height: 47px;">De forma análoga, nos encontramos con <strong>diferencias de radicales y polinomios, ambos del mismo grado o de dos radicales</strong>. En esos casos, para resolver el límite \(\displaystyle\lim_{x \to +\infty}\left(f(x)-g(x)\right)\) , debemos multiplicar y dividir por \(\left(f(x)+g(x)\right)\), para que desaparezcan las diferencias de raíces. </td>
+</tr>
+</tbody>
+</table>
+<p>Veamos un ejemplo.</p>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper CasestudyIdevice em_iDevice em_iDevice_casestudy" id="id139">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Ejemplo o ejercicio resuelto</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<section id="ta139_10" class="block iDevice_content">
+
+<p>
+Calcula el siguiente límite  <img src="exe-latex-math-2-7.gif"   />
+</p>
+
+</section>
+<section id="taquesQuestion0b139" class="block iDevice_content">
+
+
+</section>
+<form name="feedback-form-quesFeedback0b139" action="#" onsubmit="return false" class="feedback-form">
+<div class="block iDevice_buttons feedback-button js-required">
+<p><script type="text/javascript">var feedbackquesFeedback0b139text = "Mostrar retroalimentación";</script><input type="button" name="toggle-feedback-quesFeedback0b139" value="Mostrar retroalimentación" class="feedbackbutton feedback-toggler" /></p>
+</div>
+<section id="feedback-quesFeedback0b139" class="feedback js-feedback js-hidden">
+<h1 class="js-sr-av">Retroalimentación</h1>
+
+<p>
+<img src="exe-latex-math-6-3.gif"   />
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+Así podemos decir que <img src="exe-latex-math-8-2.gif"   /> tiene un comportamiento igual al de la función g(x) = x , por lo que estamos ante un límite análogo a <img src="exe-latex-math-15.gif"   align="absmiddle" />, por lo que el límite es igual a <img src="exe-latex-math-4-15.gif"   />
+</p>
+</section>
+</form>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper MultichoiceIdevice em_iDevice em_iDevice_question" id="id140">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">AV - Pregunta de Elección Múltiple</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<section class="question">
+<form name="multi-choice-form-140_2" action="#" onsubmit="return false" class="activity-form">
+<h1 class="js-sr-av">Pregunta</h1>
+<div id="taquestion140_2" class="block question iDevice_content">
+
+<p>
+Determina el siguiente límite  <img src="exe-latex-math-1-6.gif"   align="absmiddle" />
+</p>
+
+</div>
+<section class="iDevice_answers">
+<h1 class="js-sr-av">Respuestas</h1>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i140_5" class="sr-av"><a href="#answer-140_5">Opción 1</a></label><input type="radio" name="option140_2" id="i140_5" class="exe-radio-option exe-radio-option-0-4-140_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-140_5"><div id="taans140_5" class="block iDevice_content">
+0
+
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i140_128" class="sr-av"><a href="#answer-140_128">Opción 2</a></label><input type="radio" name="option140_2" id="i140_128" class="exe-radio-option exe-radio-option-1-4-140_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-140_128"><div id="taans140_128" class="block iDevice_content">
+<img src="exe-latex-math-12.gif"   />
+
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i140_131" class="sr-av"><a href="#answer-140_131">Opción 3</a></label><input type="radio" name="option140_2" id="i140_131" class="exe-radio-option exe-radio-option-2-4-140_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-140_131"><div id="taans140_131" class="block iDevice_content">
+<img src="exe-latex-math-2-8.gif"   />
+
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i140_136" class="sr-av"><a href="#answer-140_136">Opción 4</a></label><input type="radio" name="option140_2" id="i140_136" class="exe-radio-option exe-radio-option-3-4-140_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-140_136"><div id="taans140_136" class="block iDevice_content">
+1    
+
+</div>
+</div>
+</section>
+</section>
+<section class="iDevice_feedbacks js-feedback">
+<h1 class="js-sr-av">Retroalimentación</h1>
+<section id="sa0b140_2" class="feedback js-hidden">
+<div id="taf140_5" class=" iDevice_content">
+No es correcto.
+
+</div>
+</section>
+<section id="sa1b140_2" class="feedback js-hidden">
+<div id="taf140_128" class=" iDevice_content">
+La solución es un número más pequeño.
+
+</div>
+</section>
+<section id="sa2b140_2" class="feedback js-hidden">
+<div id="taf140_131" class=" iDevice_content">
+No es correcto
+
+</div>
+</section>
+<section id="sa3b140_2" class="feedback js-hidden">
+<div id="taf140_136" class=" iDevice_content">
+Correcto. 
+
+</div>
+</section>
+</section>
+</form>
+<section class="iDevice_solution feedback js-hidden">
+<h1>Solución</h1>
+<ol>
+<li><a href="#answer-140_5">Incorrecto</a><span> (<a href="#sa0b140_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-140_128">Incorrecto</a><span> (<a href="#sa1b140_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-140_131">Incorrecto</a><span> (<a href="#sa2b140_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-140_136">Opción correcta</a><span> (<a href="#sa3b140_2">Retroalimentación</a>)</span></li>
+</ol>
+</section>
+</section>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper FreeTextIdevice" id="id141">
+<div class="iDevice emphasis0">
+<div id="ta141_1" class="block iDevice_content">
+<table border="0" style="width: 100%; background-color: #e6f7d2;">
+<tbody>
+<tr>
+<td style="width: 100%;">A veces este método de <strong>multiplicar por el conjugado</strong> (la misma expresión con signo más) se puede utilizar aunque no se trate de un límite hacia el infinito.</td>
+</tr>
+</tbody>
+</table>
+<p>Veámoslo en el siguiente ejemplo.</p>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper CasestudyIdevice em_iDevice em_iDevice_casestudy" id="id142">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Ejemplo o ejercicio resuelto</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<section id="ta142_10" class="block iDevice_content">
+Halla el valor del límite   <img src="exe-latex-math-4-11.gif"   align="absmiddle" />
+
+</section>
+<section id="taquesQuestion0b142" class="block iDevice_content">
+
+<p>
+&nbsp;
+</p>
+
+</section>
+<form name="feedback-form-quesFeedback0b142" action="#" onsubmit="return false" class="feedback-form">
+<div class="block iDevice_buttons feedback-button js-required">
+<p><script type="text/javascript">var feedbackquesFeedback0b142text = "Mostrar retroalimentación";</script><input type="button" name="toggle-feedback-quesFeedback0b142" value="Mostrar retroalimentación" class="feedbackbutton feedback-toggler" /></p>
+</div>
+<section id="feedback-quesFeedback0b142" class="feedback js-feedback js-hidden">
+<h1 class="js-sr-av">Retroalimentación</h1>
+
+<p>
+Si aplicamos el límite directamente nos da la indeterminación <img src="exe-latex-math-1-12.gif"   align="absmiddle" />, para resolverla multiplicamos numerador y denominador por el conjugado del numerador.
+</p>
+<p>
+<img src="exe-latex-math-2-31.gif"   align="absmiddle" /> 
+</p>
+<p>
+Observa que en el segundo paso hemos aplicado el producto de suma por
+diferencia igual a la diferencia de cuadrados [(a-b)(a+b)=a<sup>2</sup>-b<sup>2</sup>] con lo que la raíz del numerador desaparece. 
+</p>
+</section>
+</form>
+</div>
+</div>
+</div>
+</article>
+</section>
+</div>
+<div id='bottomPagination'>
+<nav class="pagination noprt">
+<a href="ejercicios1.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="ejercicios2.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="adultos-js.js"></script></body></html>

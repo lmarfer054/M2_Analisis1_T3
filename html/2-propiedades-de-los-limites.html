@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx1y658p-h1lnae97d">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>2. Propiedades de los límites | Análisis I</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../libs/exe_effects/exe_effects.js"> </script>
+<link rel="stylesheet" href="../libs/exe_effects/exe_effects.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mx1y658p-h1lnae97d" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Límites y continuidad: Cálculo de límites. Indeterminaciones</a>
+</li>
+<li> <a href="../html/1-algebra-de-limites.html" class="no-ch">1. Álgebra de límites</a>
+</li>
+<li class="active"> <a href="../html/2-propiedades-de-los-limites.html" class="active daddy">2. Propiedades de los límites</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/3-indeterminaciones.html" class="daddy">3.  Indeterminaciones</a>
+<ul class="other-section">
+<li> <a href="../html/31-resolucion-de-limites-que-presentan-indetermina.html" class="daddy">3.1. Resolución de límites que presentan indeterminaciones I \( \left( \dfrac{0}{0} \right) \)</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios-2.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/32-resolucion-de-limites-que-presentan-indetermina.html" class="daddy">3.2. Resolución de límites que presentan indeterminaciones II \( \left( \dfrac{\pm\infty}{\pm\infty} \right) \) </a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios-3.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/33-resolucion-de-limites-que-presentan-indetermina.html" class="daddy">3.3. Resolución de límites que presentan indeterminaciones III</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios-4.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav><main id="page-mx1y658p-h1lnae97d" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis I</p>
+<p class="package-subtitle">Límites y continuidad: Cálculo de límites. Indeterminaciones</p></div>
+<div class="page-header"><h1 class="page-title">2. Propiedades de los límites</h1></div>
+</header><div id="page-content-page-mx1y658p-h1lnae97d" class="page-content">
+<article id="block-mx24kbg1-h9m17lazb" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_udl_eng_rubrica.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Operaciones con \(\infty\) y \(0\)</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795974025968-vmbzfivse" class="idevice_node text fx-verde" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1795974025968-vmbzfivse&quot;}">
+<div class="exe-text-template">
+    <div style="font-family: 'Segoe UI', Arial, sans-serif; color: #333333; line-height: 1.6;">
+<p style="margin-top: 0px; text-align: justify;">Para poder calcular límites, debemos conocer previamente las propiedades del álgebra de límites y ciertas operaciones con \( \infty \) y \( 0 \).</p>
+<p style="text-align: justify;">Si sumamos, restamos, multiplicamos... dos números reales, no tenemos ningún problema para saber el resultado, pero ¿y si es el \( \infty \)? Observa las tablas siguientes y comprueba que en ocasiones sí sabemos el resultado, pero en otras, decimos <strong>«indeterminado»</strong> pues no lo sabemos de forma inmediata, debemos trabajar más para saberlo.</p>
+</div>
+<div class="exe-fx exe-tabs">
+<h2>Sumas</h2>
+<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #333333; line-height: 1.6;">
+<div style="border: 2px solid #007932; border-radius: 15px; overflow: hidden; margin: 18px auto; width: 85%; max-width: 560px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+<table style="width: 100%; border-collapse: collapse; background-color: #ffffff; text-align: center;">
+<thead>
+<tr style="background-color: #007932; color: #ffffff;">
+<th style="padding: 12px 15px; border-right: 1px solid #ffffff; width: 60%;">Operación</th>
+<th style="padding: 12px 15px; width: 40%;">Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 11px 15px; border: 1px solid #007932;">\( (+\infty) + k \)</td>
+<td style="padding: 11px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+</tr>
+<tr>
+<td style="padding: 11px 15px; border: 1px solid #007932;">\( (-\infty) + k \)</td>
+<td style="padding: 11px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( -\infty \)</td>
+</tr>
+<tr>
+<td style="padding: 11px 15px; border: 1px solid #007932;">\( (+\infty) + (+\infty) \)</td>
+<td style="padding: 11px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+</tr>
+<tr>
+<td style="padding: 11px 15px; border: 1px solid #007932;">\( (-\infty) + (-\infty) \)</td>
+<td style="padding: 11px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( -\infty \)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="margin-bottom: 10px;">La resta es análoga. Por ejemplo:</p>
+<div style="border: 2px solid #007932; border-radius: 15px; overflow: hidden; margin: 10px auto 15px; width: 85%; max-width: 560px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+<table style="width: 100%; border-collapse: collapse; background-color: #ffffff; text-align: center;">
+<tbody>
+<tr>
+<td style="padding: 11px 15px; border: 1px solid #007932; width: 60%;">\( k - \infty \)</td>
+<td style="padding: 11px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932; width: 40%;">\( -\infty \)</td>
+</tr>
+<tr>
+<td style="padding: 11px 15px; border: 1px solid #007932;">\( k - (-\infty) \)</td>
+<td style="padding: 11px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<h2>Productos</h2>
+<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #333333; line-height: 1.6;">
+<div style="border: 2px solid #007932; border-radius: 15px; overflow: hidden; margin: 18px auto; width: 90%; max-width: 620px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+<table style="width: 100%; border-collapse: collapse; background-color: #ffffff; text-align: center;">
+<thead>
+<tr style="background-color: #007932; color: #ffffff;">
+<th style="padding: 12px 15px; border-right: 1px solid #ffffff; width: 45%;">Operación</th>
+<th style="padding: 12px 15px; border-right: 1px solid #ffffff; width: 25%;">Resultado</th>
+<th style="padding: 12px 15px; width: 30%;">Condición</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( -(+\infty) \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( -\infty \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; color: #666666;">—</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( -(-\infty) \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; color: #666666;">—</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( (+\infty) \cdot (+\infty) \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; color: #666666;">—</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( (-\infty) \cdot (-\infty) \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; color: #666666;">—</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( (-\infty) \cdot (+\infty) \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( -\infty \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; color: #666666;">—</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k \cdot (+\infty) \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k &gt; 0 \)</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k \cdot (+\infty) \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( -\infty \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k &lt; 0 \)</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k \cdot (-\infty) \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( -\infty \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k &gt; 0 \)</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k \cdot (-\infty) \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k &lt; 0 \)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="background-color: #f0fdf4; border-left: 5px solid #007932; border-radius: 0 8px 8px 0; padding: 12px 16px; margin-top: 15px;">Observa que el producto de infinitos o el producto de infinito por una constante \( k \neq 0 \) es infinito. El signo del resultado depende de la <strong>regla de los signos</strong>. Sin embargo, infinito por cero \( (\infty \cdot 0) \) es una <strong>indeterminación</strong>.</div>
+</div>
+<h2>Cocientes</h2>
+<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #333333; line-height: 1.6;">
+<div style="border: 2px solid #007932; border-radius: 15px; overflow: hidden; margin: 18px auto; width: 90%; max-width: 620px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+<table style="width: 100%; border-collapse: collapse; background-color: #ffffff; text-align: center;">
+<thead>
+<tr style="background-color: #007932; color: #ffffff;">
+<th style="padding: 12px 15px; border-right: 1px solid #ffffff; width: 45%;">Operación</th>
+<th style="padding: 12px 15px; border-right: 1px solid #ffffff; width: 25%;">Resultado</th>
+<th style="padding: 12px 15px; width: 30%;">Condición</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 12px 15px; border: 1px solid #007932;">\( \dfrac{k}{+\infty} \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( 0 \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932; color: #666666;">—</td>
+</tr>
+<tr>
+<td style="padding: 12px 15px; border: 1px solid #007932;">\( \dfrac{k}{-\infty} \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( 0 \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932; color: #666666;">—</td>
+</tr>
+<tr>
+<td style="padding: 12px 15px; border: 1px solid #007932;">\( \dfrac{k}{0} \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( \pm\infty \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932;">\( k \neq 0 \)</td>
+</tr>
+<tr>
+<td style="padding: 12px 15px; border: 1px solid #007932;">\( \dfrac{\infty}{0} \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( \infty \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932; color: #666666;">—</td>
+</tr>
+<tr>
+<td style="padding: 12px 15px; border: 1px solid #007932;">\( \dfrac{+\infty}{0} \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932; color: #666666;">—</td>
+</tr>
+<tr>
+<td style="padding: 12px 15px; border: 1px solid #007932;">\( \dfrac{-\infty}{0} \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( -\infty \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932; color: #666666;">—</td>
+</tr>
+<tr>
+<td style="padding: 12px 15px; border: 1px solid #007932;">\( \dfrac{+\infty}{k} \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932;">\( k &gt; 0 \)</td>
+</tr>
+<tr>
+<td style="padding: 12px 15px; border: 1px solid #007932;">\( \dfrac{-\infty}{k} \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( -\infty \)</td>
+<td style="padding: 12px 15px; border: 1px solid #007932;">\( k &gt; 0 \)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="background-color: #f0fdf4; border-left: 5px solid #007932; border-radius: 0 8px 8px 0; padding: 12px 16px; margin-top: 15px;">El cociente de ceros \( \left(\dfrac{0}{0}\right) \) y el de infinitos \( \left(\dfrac{\pm\infty}{\pm\infty}\right) \) es <strong>indeterminado</strong>.</div>
+</div>
+<h2>Potencias</h2>
+<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #333333; line-height: 1.6;">
+<div style="border: 2px solid #007932; border-radius: 15px; overflow: hidden; margin: 18px auto; width: 90%; max-width: 620px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+<table style="width: 100%; border-collapse: collapse; background-color: #ffffff; text-align: center;">
+<thead>
+<tr style="background-color: #007932; color: #ffffff;">
+<th style="padding: 12px 15px; border-right: 1px solid #ffffff; width: 45%;">Operación</th>
+<th style="padding: 12px 15px; border-right: 1px solid #ffffff; width: 25%;">Resultado</th>
+<th style="padding: 12px 15px; width: 30%;">Condición</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( (+\infty)^{+\infty} \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; color: #666666;">—</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( (+\infty)^{-\infty} \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( 0 \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; color: #666666;">—</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( (+\infty)^{k} \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k &gt; 0 \)</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( (+\infty)^{k} \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( 0 \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k &lt; 0 \)</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k^{+\infty} \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k &gt; 1 \)</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k^{-\infty} \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( 0 \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k &gt; 1 \)</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k^{+\infty} \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( 0 \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( 0 &lt; k &lt; 1 \)</td>
+</tr>
+<tr>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( k^{-\infty} \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932; background-color: #f0fdf4; font-weight: bold; color: #007932;">\( +\infty \)</td>
+<td style="padding: 10px 15px; border: 1px solid #007932;">\( 0 &lt; k &lt; 1 \)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="background-color: #f0fdf4; border-left: 5px solid #007932; border-radius: 0 8px 8px 0; padding: 12px 16px; margin-top: 15px;">Las potencias \( \infty^0 \), \( 0^0 \) y \( 1^\infty \) son <strong>indeterminaciones</strong>.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article><article id="block-mx1y658r-1lu3mozeu" class="box no-header caja-postit">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/yoneco.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx1y658r-cfuhx763j" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx1y658r-cfuhx763j&quot;}">
+<div class="exe-text-template">
+    <p>Debemos señalar que estas indicaciones<span> </span><span style="color: #e03e2d;">no son operaciones propiamente dichas</span>, sino simplemente un recurso para ayudarnos a resolver límites.</p>
+<p>Debemos tener claro que<span> </span><span style="color: #e03e2d;">infinito no es un número</span>.</p>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/1-algebra-de-limites.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/ejercicios.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

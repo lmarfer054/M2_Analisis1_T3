@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="es">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>3.2. Resolución de límites que presentan indeterminaciones II \( \left( \dfrac{\pm\infty}{\pm\infty} \right) \) | MT2 - Tema 3.3: Límites y continuidad: Cálculo de límites. Indeterminaciones </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta name="author" content="IEDA" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe-jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body class="exe-web-site exe-auto-math" id="exe-node-23"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<header id="header" ><div id="headerContent">MT2 - Tema 3.3: Límites y continuidad: Cálculo de límites. Indeterminaciones</div></header>
+<nav id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Límites y continuidad: Cálculo de límites. Indeterminaciones</a></li>
+   <li><a href="1_lgebra_de_lmites.html" class="no-ch">1. Álgebra de límites</a></li>
+   <li><a href="2_propiedades_de_los_lmites.html" class="daddy">2. Propiedades de los límites</a>
+   <ul class="other-section">
+      <li><a href="ejercicios.html" class="no-ch">Ejercicios</a></li>
+   </ul>
+   </li>
+   <li class="current-page-parent"><a href="3__indeterminaciones.html" class="current-page-parent daddy">3.  Indeterminaciones</a>
+   <ul>
+      <li><a href="31_resolucin_de_lmites_que_presentan_indeterminaciones_i__left_dfrac00_right_.html" class="daddy">3.1. Resolución de límites que presentan indeterminaciones I \( \left( \dfrac{0}{0} \right) \)</a>
+      <ul class="other-section">
+         <li><a href="ejercicios0.html" class="no-ch">Ejercicios</a></li>
+      </ul>
+      </li>
+      <li id="active"><a href="32_resolucin_de_lmites_que_presentan_indeterminaciones_ii__left_dfracpminftypminfty_right_.html" class="active daddy">3.2. Resolución de límites que presentan indeterminaciones II \( \left( \dfrac{\pm\infty}{\pm\infty} \right) \)</a>
+      <ul>
+         <li><a href="ejercicios1.html" class="no-ch">Ejercicios</a></li>
+      </ul>
+      </li>
+      <li><a href="33_resolucin_de_lmites_que_presentan_indeterminaciones_iii.html" class="daddy">3.3. Resolución de límites que presentan indeterminaciones III</a>
+      <ul class="other-section">
+         <li><a href="ejercicios2.html" class="no-ch">Ejercicios</a></li>
+      </ul>
+      </li>
+   </ul>
+   </li>
+   <li><a href="4_especial_selectividad.html" class="no-ch">4. Especial Selectividad</a></li>
+</ul>
+</nav>
+<div id='topPagination'>
+<nav class="pagination noprt">
+<a href="ejercicios0.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="ejercicios1.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<div id="main-wrapper">
+<section id="main">
+<header id="nodeDecoration"><h1 id="nodeTitle">3.2. Resolución de límites que presentan indeterminaciones II \( \left( \dfrac{\pm\infty}{\pm\infty} \right) \)</h1></header>
+<article class="iDevice_wrapper textIdevice" id="id32">
+<div class="iDevice emphasis0" >
+<div id="ta32_168_2" class="block iDevice_content">
+<div class="exe-text"><p>Sea \(f(x) = \dfrac{a_1 x^p + a_2 x^{p-1} + \dots}{b_1 x^q + b_2 x^{q-1} + \dots}\), entonces esta función tendrá en el infinito el mismo comportamiento que \(\dfrac{a_1 x^p}{b_1 x^q}\)</p>
+<p>Así</p>
+<table border="0" style="width: 100%; background-color: #f6ffe5;" cellpadding="9">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>\(\lim\limits_{x\to +\infty}f(x)=\left\{\begin{matrix*}[l] \text{si } p\gt q \longrightarrow \lim\limits_{x\to +\infty}f(x)= \pm \infty \longrightarrow\left \{ \begin{matrix*} \text{si } sg(a_1)=sg(b_1)\longrightarrow \lim\limits_{x\to +\infty}f(x)= + \infty\\ \text{si } sg(a_1) \neq sg(b_1) \longrightarrow \lim\limits_{x\to +\infty}f(x)= - \infty\\ \end{matrix*}\right. \\ \text{si }p=q \longrightarrow\lim\limits_{x\to +\infty}f(x)=\dfrac{a_1}{b_1}\\ \text{si }p&lt;q \longrightarrow\lim\limits_{x\to +\infty}f(x)=0\end{matrix*} \right. \)</p>
+<p>\(\lim\limits_{x\to -\infty}f(x)=\left\{\begin{matrix*}[l] \text{si } p\gt q \longrightarrow \lim\limits_{x\to -\infty}f(x)= \pm \infty \longrightarrow\left \{ \begin{matrix*}[r] \text{si } p, q \text{ tienen igual paridad} \left \{ \begin{matrix*} \text{si } sg(a_1)=sg(b_1)\longrightarrow \lim\limits_{x\to -\infty}f(x)= + \infty\\ \text{si } sg(a_1) \neq sg(b_1) \longrightarrow \lim\limits_{x\to -\infty}f(x)= - \infty\\ \end{matrix*}\right.\\ \text{si } p,q \text{ tienen distinta paridad} \left \{ \begin{matrix*} \text{si } sg(a_1)=sg(b_1)\longrightarrow \lim\limits_{x\to -\infty}f(x)= - \infty\\ \text{si } sg(a_1) \neq sg(b_1) \longrightarrow \lim\limits_{x\to -\infty}f(x)= + \infty\\ \end{matrix*}\right.\\ \end{matrix*}\right. \\ \text{si }p=q \longrightarrow\lim\limits_{x\to -\infty}f(x)=\dfrac{a_1}{b_1}\\ \text{si }p&lt;q \longrightarrow\lim\limits_{x\to -\infty}f(x)=0\end{matrix*} \right. \)</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p> <br /> </p></div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper CasestudyIdevice em_iDevice em_iDevice_casestudy" id="id125">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Ejemplo o ejercicio resuelto</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<section id="ta125_10" class="block iDevice_content">
+<p>
+Calcula  el siguiente límite: <img src="exe-latex-math-2-10.gif"   align="middle" />
+</p>
+
+</section>
+<section id="taquesQuestion0b125" class="block iDevice_content">
+
+</section>
+<form name="feedback-form-quesFeedback0b125" action="#" onsubmit="return false" class="feedback-form">
+<div class="block iDevice_buttons feedback-button js-required">
+<p><script type="text/javascript">var feedbackquesFeedback0b125text = "Mostrar retroalimentación";</script><input type="button" name="toggle-feedback-quesFeedback0b125" value="Mostrar retroalimentación" class="feedbackbutton feedback-toggler" /></p>
+</div>
+<section id="feedback-quesFeedback0b125" class="feedback js-feedback js-hidden">
+<h1 class="js-sr-av">Retroalimentación</h1>
+<p>
+&nbsp;
+</p>
+<p>
+<img src="exe-latex-math-3-10.gif"   align="middle" />
+</p>
+<p>
+&nbsp;
+</p>
+</section>
+</form>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper CasestudyIdevice em_iDevice em_iDevice_casestudy" id="id126">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Ejemplo o ejercicio resuelto</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<section id="ta126_10" class="block iDevice_content">
+
+<p>
+Determina el límite de las  siguientes funciones:
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+1.    <img src="exe-latex-math-6-8.gif"   align="absmiddle" /> 
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+2.   <img src="exe-latex-math-8-3.gif"   align="absmiddle" /> 
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+3.  <img src="exe-latex-math-10-5.gif"   align="absmiddle" /> 
+</p>
+<p>
+&nbsp;
+</p>
+
+</section>
+<section id="taquesQuestion0b126" class="block iDevice_content">
+Observa  el  mayor  exponente de cada una  de las expresiones algebraicas que forman la fracción.
+
+</section>
+<form name="feedback-form-quesFeedback0b126" action="#" onsubmit="return false" class="feedback-form">
+<div class="block iDevice_buttons feedback-button js-required">
+<p><script type="text/javascript">var feedbackquesFeedback0b126text = "Mostrar retroalimentación";</script><input type="button" name="toggle-feedback-quesFeedback0b126" value="Mostrar retroalimentación" class="feedbackbutton feedback-toggler" /></p>
+</div>
+<section id="feedback-quesFeedback0b126" class="feedback js-feedback js-hidden">
+<h1 class="js-sr-av">Retroalimentación</h1>
+
+<p>
+Si observas  el recuadro &quot;Importante&quot;,  puedes observar como se calculan los  límites indicados.
+</p>
+<p>
+1. En este caso, el exponente  de mayor de la  expresión algebraica que actua como numerador, es mayor que  el mayor exponente de la fracción que actua como denominador. Por lo tanto, el resultado del límite es  <img src="exe-latex-math-12.gif"   />, es decir
+</p>
+<p>
+<img src="exe-latex-math-2-3.gif"   align="absmiddle" /> 
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+2. En el segundo caso, nos encontramos con que el mayor grado del numerador y del denominador, son iguales. Por lo tanto
+</p>
+<p>
+<img src="exe-latex-math-3-1.gif"   align="absmiddle" />
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+3. En el último caso, podemos observar que el grado del  denominador es superior al del numerador. Entonces
+</p>
+<p>
+<img src="exe-latex-math-5-1.gif"   align="absmiddle" /> 
+</p>
+<p>
+&nbsp;
+</p>
+</section>
+</form>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper MultichoiceIdevice em_iDevice em_iDevice_question" id="id127">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">AV - Pregunta de Elección Múltiple</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<section class="question">
+<form name="multi-choice-form-127_2" action="#" onsubmit="return false" class="activity-form">
+<h1 class="js-sr-av">Pregunta</h1>
+<div id="taquestion127_2" class="block question iDevice_content">
+<p>Indica el l&iacute;mite de la siguiente funci&oacute;n:&nbsp; <img src="exe-latex-math-3-3.gif"   align="absmiddle" /></p>
+</div>
+<section class="iDevice_hint">
+<h1 class="iDevice_hint_title">Sugerencia</h1>
+<div class="iDevice_hint_content js-hidden">
+<div id="tahint127_2" class="block iDevice_content">
+<p>Recuerda que el coeficiente de <img src="exe-latex-math-5-2.gif"   /> es 1</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answers">
+<h1 class="js-sr-av">Respuestas</h1>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i127_5" class="sr-av"><a href="#answer-127_5">Opción 1</a></label><input type="radio" name="option127_2" id="i127_5" class="exe-radio-option exe-radio-option-0-4-127_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-127_5"><div id="taans127_5" class="block iDevice_content">
+<p>1</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i127_42" class="sr-av"><a href="#answer-127_42">Opción 2</a></label><input type="radio" name="option127_2" id="i127_42" class="exe-radio-option exe-radio-option-1-4-127_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-127_42"><div id="taans127_42" class="block iDevice_content">
+<p>6</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i127_45" class="sr-av"><a href="#answer-127_45">Opción 3</a></label><input type="radio" name="option127_2" id="i127_45" class="exe-radio-option exe-radio-option-2-4-127_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-127_45"><div id="taans127_45" class="block iDevice_content">
+<p>0</p>
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i127_48" class="sr-av"><a href="#answer-127_48">Opción 4</a></label><input type="radio" name="option127_2" id="i127_48" class="exe-radio-option exe-radio-option-3-4-127_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-127_48"><div id="taans127_48" class="block iDevice_content">
+<p><img src="exe-latex-math-12.gif"   /></p>
+</div>
+</div>
+</section>
+</section>
+<section class="iDevice_feedbacks js-feedback">
+<h1 class="js-sr-av">Retroalimentación</h1>
+<section id="sa0b127_2" class="feedback js-hidden">
+<div id="taf127_5" class=" iDevice_content">
+<p>Estas seguro? Sigue intent&aacute;ndolo.</p>
+</div>
+</section>
+<section id="sa1b127_2" class="feedback js-hidden">
+<div id="taf127_42" class=" iDevice_content">
+<p>&iexcl;&iexcl;Correcto!!</p>
+</div>
+</section>
+<section id="sa2b127_2" class="feedback js-hidden">
+<div id="taf127_45" class=" iDevice_content">
+<p>Estas seguro? Sigue intent&aacute;ndolo.</p>
+</div>
+</section>
+<section id="sa3b127_2" class="feedback js-hidden">
+<div id="taf127_48" class=" iDevice_content">
+<p>Estas seguro? Sigue intent&aacute;ndolo.</p>
+</div>
+</section>
+</section>
+</form>
+<section class="iDevice_solution feedback js-hidden">
+<h1>Solución</h1>
+<ol>
+<li><a href="#answer-127_5">Incorrecto</a><span> (<a href="#sa0b127_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-127_42">Opción correcta</a><span> (<a href="#sa1b127_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-127_45">Incorrecto</a><span> (<a href="#sa2b127_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-127_48">Incorrecto</a><span> (<a href="#sa3b127_2">Retroalimentación</a>)</span></li>
+</ol>
+</section>
+</section>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper FreeTextIdevice" id="id128">
+<div class="iDevice emphasis0">
+<div id="ta128_1" class="block iDevice_content">
+Obviamente, los polinomios son las expresiones  algebraicas más sencillas para calcular límites ¿Qué  ocurrirá  si  introducimos  expresiones radicales?
+
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper textIdevice" id="id33">
+<div class="iDevice emphasis0" >
+<div id="ta33_169_2" class="block iDevice_content">
+<div class="exe-text"><table border="0" style="width: 100%; background-color: #e6f7d2;" cellpadding="9">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>En los límites en los que aparezcan <strong>expresiones radicales,</strong> tendremos en cuenta que</p>
+<p> \(\sqrt[p]{a x^n + \dots}\) se comporta como \(\sqrt[p]{a} \cdot x^{\frac{n}{p}}\)</p>
+<p>Ahora, simpelmente aplicamos de nuevo la regla de los límites de cocientes de polinomios.</p>
+</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper CasestudyIdevice em_iDevice em_iDevice_casestudy" id="id130">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Ejemplo o ejercicio resuelto</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<section id="ta130_10" class="block iDevice_content">
+
+<p>
+Calcula los siguientes límites cuando x tiende a + <img src="exe-latex-math-4.gif"   />
+</p>
+<p>
+&nbsp;
+</p>
+<p align="left">
+1.      <img src="exe-latex-math-3-4.gif"   align="absmiddle" /> 
+</p>
+<div align="left">
+</div>
+<p align="left">
+&nbsp;
+</p>
+<div align="left">
+2.                 <img src="exe-latex-math-6-10.gif"   align="absmiddle" />
+</div>
+<p>
+&nbsp;
+</p>
+<p>
+&nbsp;
+</p>
+
+</section>
+<section id="taquesQuestion0b130" class="block iDevice_content">
+
+
+</section>
+<form name="feedback-form-quesFeedback0b130" action="#" onsubmit="return false" class="feedback-form">
+<div class="block iDevice_buttons feedback-button js-required">
+<p><script type="text/javascript">var feedbackquesFeedback0b130text = "Mostrar retroalimentación";</script><input type="button" name="toggle-feedback-quesFeedback0b130" value="Mostrar retroalimentación" class="feedbackbutton feedback-toggler" /></p>
+</div>
+<section id="feedback-quesFeedback0b130" class="feedback js-feedback js-hidden">
+<h1 class="js-sr-av">Retroalimentación</h1>
+
+<p>
+Utililzaremos el  enunciado indicado en el recuadro &quot;Importante&quot;
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+1.   <img src="exe-latex-math-10-6.gif"   align="absmiddle" />
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+2.   <img src="exe-latex-math-5-3.gif"   align="absmiddle" /> 
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+El límite es 0 al ser el exponente del numerador menor que el del denominador.
+</p>
+</section>
+</form>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper MultichoiceIdevice em_iDevice em_iDevice_question" id="id131">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">AV - Pregunta de Elección Múltiple</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<section class="question">
+<form name="multi-choice-form-131_2" action="#" onsubmit="return false" class="activity-form">
+<h1 class="js-sr-av">Pregunta</h1>
+<div id="taquestion131_2" class="block question iDevice_content">
+
+<p>
+Calcula el siguiente límite:  <img src="exe-latex-math-4-12.gif"   align="middle" />
+</p>
+
+</div>
+<section class="iDevice_answers">
+<h1 class="js-sr-av">Respuestas</h1>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i131_5" class="sr-av"><a href="#answer-131_5">Opción 1</a></label><input type="radio" name="option131_2" id="i131_5" class="exe-radio-option exe-radio-option-0-4-131_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-131_5"><div id="taans131_5" class="block iDevice_content">
+0
+
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i131_117" class="sr-av"><a href="#answer-131_117">Opción 2</a></label><input type="radio" name="option131_2" id="i131_117" class="exe-radio-option exe-radio-option-1-4-131_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-131_117"><div id="taans131_117" class="block iDevice_content">
+1
+
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i131_120" class="sr-av"><a href="#answer-131_120">Opción 3</a></label><input type="radio" name="option131_2" id="i131_120" class="exe-radio-option exe-radio-option-2-4-131_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-131_120"><div id="taans131_120" class="block iDevice_content">
+-3
+
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i131_123" class="sr-av"><a href="#answer-131_123">Opción 4</a></label><input type="radio" name="option131_2" id="i131_123" class="exe-radio-option exe-radio-option-3-4-131_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-131_123"><div id="taans131_123" class="block iDevice_content">
+<img src="exe-latex-math-12.gif"   />
+
+</div>
+</div>
+</section>
+</section>
+<section class="iDevice_feedbacks js-feedback">
+<h1 class="js-sr-av">Retroalimentación</h1>
+<section id="sa0b131_2" class="feedback js-hidden">
+<div id="taf131_5" class=" iDevice_content">
+No es correcto. 
+
+</div>
+</section>
+<section id="sa1b131_2" class="feedback js-hidden">
+<div id="taf131_117" class=" iDevice_content">
+Piénsalo mejor. 
+
+</div>
+</section>
+<section id="sa2b131_2" class="feedback js-hidden">
+<div id="taf131_120" class=" iDevice_content">
+Inténtalo otra vez. 
+
+</div>
+</section>
+<section id="sa3b131_2" class="feedback js-hidden">
+<div id="taf131_123" class=" iDevice_content">
+Correcto. 
+
+</div>
+</section>
+</section>
+</form>
+<section class="iDevice_solution feedback js-hidden">
+<h1>Solución</h1>
+<ol>
+<li><a href="#answer-131_5">Incorrecto</a><span> (<a href="#sa0b131_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-131_117">Incorrecto</a><span> (<a href="#sa1b131_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-131_120">Incorrecto</a><span> (<a href="#sa2b131_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-131_123">Opción correcta</a><span> (<a href="#sa3b131_2">Retroalimentación</a>)</span></li>
+</ol>
+</section>
+</section>
+</div>
+</div>
+</div>
+</article>
+</section>
+</div>
+<div id='bottomPagination'>
+<nav class="pagination noprt">
+<a href="ejercicios0.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="ejercicios1.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="adultos-js.js"></script></body></html>

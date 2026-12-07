@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="es">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>1. Álgebra de límites | MT2 - Tema 3.3: Límites y continuidad: Cálculo de límites. Indeterminaciones </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta name="author" content="IEDA" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe-jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body class="exe-web-site exe-auto-math" id="exe-node-17"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<header id="header" ><div id="headerContent">MT2 - Tema 3.3: Límites y continuidad: Cálculo de límites. Indeterminaciones</div></header>
+<nav id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Límites y continuidad: Cálculo de límites. Indeterminaciones</a></li>
+   <li id="active"><a href="1_lgebra_de_lmites.html" class="active no-ch">1. Álgebra de límites</a></li>
+   <li><a href="2_propiedades_de_los_lmites.html" class="daddy">2. Propiedades de los límites</a>
+   <ul class="other-section">
+      <li><a href="ejercicios.html" class="no-ch">Ejercicios</a></li>
+   </ul>
+   </li>
+   <li><a href="3__indeterminaciones.html" class="daddy">3.  Indeterminaciones</a>
+   <ul class="other-section">
+      <li><a href="31_resolucin_de_lmites_que_presentan_indeterminaciones_i__left_dfrac00_right_.html" class="daddy">3.1. Resolución de límites que presentan indeterminaciones I \( \left( \dfrac{0}{0} \right) \)</a>
+      <ul class="other-section">
+         <li><a href="ejercicios0.html" class="no-ch">Ejercicios</a></li>
+      </ul>
+      </li>
+      <li><a href="32_resolucin_de_lmites_que_presentan_indeterminaciones_ii__left_dfracpminftypminfty_right_.html" class="daddy">3.2. Resolución de límites que presentan indeterminaciones II \( \left( \dfrac{\pm\infty}{\pm\infty} \right) \)</a>
+      <ul class="other-section">
+         <li><a href="ejercicios1.html" class="no-ch">Ejercicios</a></li>
+      </ul>
+      </li>
+      <li><a href="33_resolucin_de_lmites_que_presentan_indeterminaciones_iii.html" class="daddy">3.3. Resolución de límites que presentan indeterminaciones III</a>
+      <ul class="other-section">
+         <li><a href="ejercicios2.html" class="no-ch">Ejercicios</a></li>
+      </ul>
+      </li>
+   </ul>
+   </li>
+   <li><a href="4_especial_selectividad.html" class="no-ch">4. Especial Selectividad</a></li>
+</ul>
+</nav>
+<div id='topPagination'>
+<nav class="pagination noprt">
+<a href="index.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="2_propiedades_de_los_lmites.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+<div id="main-wrapper">
+<section id="main">
+<header id="nodeDecoration"><h1 id="nodeTitle">1. Álgebra de límites</h1></header>
+<article class="iDevice_wrapper FreeTextIdevice" id="id97">
+<div class="iDevice emphasis0">
+<div id="ta97_1" class="block iDevice_content">
+Ya  conoces la definición de un límite cuando x tiende a un determinado valor ¿qué podemos decir  del límite  de una función cuando x tiene a un valor  y está formada por  una combinacion de  dos  funciones? ¿Dependerá el límite  de  nuestra función de los límites de las funciones que lo forman? ¿Ocurrirá igual que con las palabras compuestas?  
+
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper textIdevice em_iDevice" id="id25">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h1 class="iDeviceTitle">Álgebra de límites</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta25_157_2" class="block iDevice_content">
+<div class="exe-text"><p>Sean los siguientes límites \(\lim\limits_{x \to a} f(x) = b\) y \(\lim\limits_{x \to a} g(x) = c\). Entonces:</p>
+<p></p>
+<table border="0" style="width: 97.365%; background-color: #e6f7d2;" cellspacing="15" cellpadding="9">
+<tbody>
+<tr>
+<td style="width: 100%;">\(\lim\limits_{x \to a} [f(x)+g(x)] = \lim\limits_{x \to a} f(x) + \lim\limits_{x \to a} g(x) = b+c\)</td>
+</tr>
+<tr>
+<td style="width: 100%;">\(\lim\limits_{x \to a} [f(x)-g(x)] = \lim\limits_{x \to a} f(x) - \lim\limits_{x \to a} g(x) = b-c\)</td>
+</tr>
+<tr>
+<td style="width: 100%;">\(\lim\limits_{x \to a} [f(x)\cdot g(x)] = \lim\limits_{x \to a} f(x) \cdot \lim\limits_{x \to a} g(x) = b\cdot c\)</td>
+</tr>
+<tr>
+<td style="width: 100%;">Si  \(c \ne 0\) entonces  \(\lim\limits_{x \to a} \dfrac{f(x)}{g(x)} = \dfrac{\lim\limits_{x \to a} f(x)}{\lim\limits_{x \to a} g(x)} = \dfrac{b}{c}\)</td>
+</tr>
+<tr>
+<td style="width: 100%;">Si  \(f(x)&gt;0, \quad \lim\limits_{x \to a} f(x)^{g(x)} = \left[\lim\limits_{x \to a} f(x)\right]^{\lim\limits_{x \to a} g(x)} = b^c\)</td>
+</tr>
+<tr>
+<td style="width: 100%;">Si  \(n\)  es impar ó si \(n\)  es par y  \(f(x) \ge 0\) , entonces \(\lim\limits_{x \to a} \sqrt[n]{f(x)} = \sqrt[n]{\lim\limits_{x \to a} f(x)} = \sqrt[n]{b}\)</td>
+</tr>
+</tbody>
+</table>
+<p><br />  El valor \(a\) puede ser un valor positivo, un valor negativo, \(+\infty \text{ ó } -\infty\)</p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper CasestudyIdevice em_iDevice em_iDevice_casestudy" id="id100">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">Ejemplo o ejercicio resuelto</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta100_10" class="block iDevice_content">
+
+<p>
+Sean <img src="exe-latex-math-2.gif"   align="absmiddle" /> y <img src="exe-latex-math-4-3.gif"   align="absmiddle" /> tal que <img src="exe-latex-math-1-3.gif"   align="absmiddle" /> y <img src="exe-latex-math-20.gif"   align="absmiddle" />.
+</p>
+<p>
+Calcula
+</p>
+<p>
+1.  <img src="exe-latex-math-6-5.gif"   align="middle" />
+</p>
+<p>
+2.   <img src="exe-latex-math-7.gif"   align="absmiddle" />
+</p>
+<p>
+3.   <img src="exe-latex-math-10-1.gif"   align="absmiddle" /> 
+</p>
+<p>
+4.   <img src="exe-latex-math-1-4.gif"   align="absmiddle" />
+</p>
+
+</div>
+<section id="taquesQuestion0b100" class="block iDevice_content">
+
+
+</section>
+<form name="feedback-form-quesFeedback0b100" action="#" onsubmit="return false" class="feedback-form">
+<div class="block iDevice_buttons feedback-button js-required">
+<p><script type="text/javascript">var feedbackquesFeedback0b100text = "Mostrar retroalimentación";</script><input type="button" name="toggle-feedback-quesFeedback0b100" value="Mostrar retroalimentación" class="feedbackbutton feedback-toggler" /></p>
+</div>
+<section id="feedback-quesFeedback0b100" class="feedback js-feedback js-hidden">
+<h1 class="js-sr-av">Retroalimentación</h1>
+
+<p>
+Para determinar los límites de las nuevos funciones, utilizaremos el álgebra de límites.
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+1. <img src="exe-latex-math-1-8.gif"   align="middle" />
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+2. <img src="exe-latex-math-2-38.gif"   align="middle" /> 
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+3. <img src="exe-latex-math-3.gif"   align="absmiddle" /> 
+</p>
+<p>
+&nbsp;
+</p>
+<p>
+4. <img src="exe-latex-math-2-12.gif"   align="absmiddle" /> 
+</p>
+<p>
+&nbsp;
+</p>
+</section>
+</form>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper ClozeIdevice em_iDevice em_iDevice_question" id="id101">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">AV - Actividad de Espacios en Blanco</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<section id="ta101_21" class="block instructions iDevice_content">
+
+</section>
+
+    <section class="activity" id="activity-101_22"><form name="cloze-form-101_22" action="#" class="activity-form cloze-activity-form"><div id="cloze101_22"><input type="hidden" name="clozeFlag101_22.strictMarking" id="clozeFlag101_22.strictMarking" value="false"/>
+<input type="hidden" name="clozeFlag101_22.checkCaps" id="clozeFlag101_22.checkCaps" value="false"/>
+<input type="hidden" name="clozeFlag101_22.instantMarking" id="clozeFlag101_22.instantMarking" value="false"/>
+Aplicando las operaciones anteriores, calcula el valor de  <img src="exe-latex-math-2-13.gif"   align="absmiddle"></img>  = <label for="clozeBlank101_22.0" class="sr-av">Rellenar huecos (1):</label><input class="autocomplete-off" type="text" value="" id="clozeBlank101_22.0" style="width:2ch" /><span style="display:none" id="clozeAnswer101_22.0">JXUwMDY5JXUwMDAz
+</span>.
+<div class="block iDevice_buttons"><p><input class="button" type="submit" name="submit101_22" value="Enviar"  id="submit101_22" />
+<input type="button" name="restart101_22" value="Reiniciar" style="display:none" id="restart101_22" onclick="$exe.cloze.restart('101_22')" />
+ <input type="button" name="101_22showAnswersButton" value="Mostrar las respuestas" style="display:none" id="showAnswersButton101_22" onclick="$exe.cloze.fillInputs('101_22')" />
+<span class="js-hidden js-warning">Habilitar JavaScript</span></p></div><div id="clozeScore101_22"></div></div></form></section>
+    <section id="ta101_23" class="feedback js-feedback iDevice_content" style="display:none">
+
+
+</section>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper MultichoiceIdevice em_iDevice em_iDevice_question" id="id102">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header"><h1 class="iDeviceTitle">AV - Pregunta de Elección Múltiple</h1></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<section class="question">
+<form name="multi-choice-form-102_2" action="#" onsubmit="return false" class="activity-form">
+<h1 class="js-sr-av">Pregunta</h1>
+<div id="taquestion102_2" class="block question iDevice_content">
+
+<p>
+Determina el límite<img src="exe-latex-math-2-26.gif"   align="middle" />
+</p>
+
+</div>
+<section class="iDevice_answers">
+<h1 class="js-sr-av">Respuestas</h1>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i102_5" class="sr-av"><a href="#answer-102_5">Opción 1</a></label><input type="radio" name="option102_2" id="i102_5" class="exe-radio-option exe-radio-option-0-4-102_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-102_5"><div id="taans102_5" class="block iDevice_content">
+0    
+
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i102_56" class="sr-av"><a href="#answer-102_56">Opción 2</a></label><input type="radio" name="option102_2" id="i102_56" class="exe-radio-option exe-radio-option-1-4-102_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-102_56"><div id="taans102_56" class="block iDevice_content">
+<img src="exe-latex-math-4-15.gif"   />
+
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i102_59" class="sr-av"><a href="#answer-102_59">Opción 3</a></label><input type="radio" name="option102_2" id="i102_59" class="exe-radio-option exe-radio-option-2-4-102_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-102_59"><div id="taans102_59" class="block iDevice_content">
+<img src="exe-latex-math-12.gif"   />
+
+</div>
+</div>
+</section>
+<section class="iDevice_answer">
+<p class="iDevice_answer-field js-required">
+<label for="i102_64" class="sr-av"><a href="#answer-102_64">Opción 4</a></label><input type="radio" name="option102_2" id="i102_64" class="exe-radio-option exe-radio-option-3-4-102_2-multi"/>
+</p>
+<div class="iDevice_answer-content" id="answer-102_64"><div id="taans102_64" class="block iDevice_content">
+<img src="exe-latex-math-2-24.gif"   />
+
+</div>
+</div>
+</section>
+</section>
+<section class="iDevice_feedbacks js-feedback">
+<h1 class="js-sr-av">Retroalimentación</h1>
+<section id="sa0b102_2" class="feedback js-hidden">
+<div id="taf102_5" class=" iDevice_content">
+No es correcto
+
+</div>
+</section>
+<section id="sa1b102_2" class="feedback js-hidden">
+<div id="taf102_56" class=" iDevice_content">
+Correcto
+
+</div>
+</section>
+<section id="sa2b102_2" class="feedback js-hidden">
+<div id="taf102_59" class=" iDevice_content">
+Inténtalo de nuevo
+
+</div>
+</section>
+<section id="sa3b102_2" class="feedback js-hidden">
+<div id="taf102_64" class=" iDevice_content">
+No es correcto.
+
+</div>
+</section>
+</section>
+</form>
+<section class="iDevice_solution feedback js-hidden">
+<h1>Solución</h1>
+<ol>
+<li><a href="#answer-102_5">Incorrecto</a><span> (<a href="#sa0b102_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-102_56">Opción correcta</a><span> (<a href="#sa1b102_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-102_59">Incorrecto</a><span> (<a href="#sa2b102_2">Retroalimentación</a>)</span></li>
+<li><a href="#answer-102_64">Incorrecto</a><span> (<a href="#sa3b102_2">Retroalimentación</a>)</span></li>
+</ol>
+</section>
+</section>
+</div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper FreeTextIdevice" id="id103">
+<div class="iDevice emphasis0">
+<div id="ta103_1" class="block iDevice_content">
+<h3><span style="color: #008000;">Límites de funciones polinómicas en el infinito</span></h3>
+<p>¿Qué ocurrirá con los límites cuando x tiende a <img src="exe-latex-math-12.gif"   align="bottom" />? ¿El resultado siempre será <img src="exe-latex-math-12.gif"   align="bottom" />?¿Y cuando x tiende a <img src="exe-latex-math-4-18.gif"   align="absmiddle" /> ?</p>
+<p>Lo primero que debemos tener en cuenta es que <span style="color: #008000;"><strong>al hacer el límite en el infinito de un polinomio, tan sólo debemos tener en cuenta el comportamiento en dicho infinito del término principal</strong></span> (el de mayor exponente). Digamos que el monomio líder es cabeza de carrera y es el que determinará el lugar al que tenderá el límite.</p>
+<p>Vamos a analizar el siguiente límite <img src="exe-latex-math-3-7.gif"   align="absmiddle" />.</p>
+<p>Para ello tan sólo habrá que estudiar el comportamiento en <img src="exe-latex-math-12.gif"   align="bottom" /> del líder, esto es:</p>
+<p><img src="exe-latex-math-5-5.gif"   align="absmiddle" /></p>
+<p>Obviamente, cuando x crece infinitamente, el valor de la función tiende no a <img src="exe-latex-math-12.gif"   align="absmiddle" />, sino a <img src="exe-latex-math-4-18.gif"   align="absmiddle" />. Si analizas minuciosamente el por qué de la respuesta, te darás cuenta que esto es debido al coeficiente principal del polinomio <img src="exe-latex-math-6-2.gif"   align="bottom" />, igual a -1. El límite de una función polinómica cuando x tiende a <img src="exe-latex-math-12.gif"   align="absmiddle" />, <strong>depende del signo del coeficiente líder</strong>. Para calcular el límite, puedes comprobar que solo tenemos en cuenta el monomio de mayor grado.</p>
+<p>¿Y si x tiende a <img src="exe-latex-math-4-18.gif"   align="absmiddle" />? Analizamos el mismo límite <img src="exe-latex-math-7-1.gif"   align="absmiddle" />. Al elevar cualquier número negativo al cuadrado, obtendremos un número positivo, pero debido al coeficiente líder, obtendremos un límite igual a <img src="exe-latex-math-4-18.gif"   align="absmiddle" />.</p>
+<p>Sin embargo si tratamos la función <img src="exe-latex-math-9-4.gif"   align="absmiddle" />, obtendremos como límite <img src="exe-latex-math-12.gif"   align="bottom" />.</p>
+<p>Has podido comprobar que la paridad del exponente solo interviene cuando el límite tiende a <img src="exe-latex-math-4-18.gif"   align="absmiddle" /></p>
+<p> </p>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper textIdevice" id="id26">
+<div class="iDevice emphasis0" >
+<div id="ta26_158_2" class="block iDevice_content">
+<div class="exe-text"><p><img src="img0.png" width="498" height="245" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p></div>
+</div>
+</div>
+</article>
+<article class="iDevice_wrapper FreeTextIdevice" id="id105">
+<div class="iDevice emphasis0">
+<div id="ta105_1" class="block iDevice_content">
+<p>Debes tener en cuenta esta tabla a la hora de calcular los límites de raíces de polinomios. Recuerda que no existe la raíz par de números negativos, por lo que no tiene sentido hablar del siguiente límite,<img src="exe-latex-math-3-6.gif"   align="absmiddle" /> . Es recomendable, para calcular límites de raíces,  determinar en primer lugar el límite del radicando.</p>
+</div>
+</div>
+</article>
+</section>
+</div>
+<div id='bottomPagination'>
+<nav class="pagination noprt">
+<a href="index.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="2_propiedades_de_los_lmites.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</nav>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="adultos-js.js"></script></body></html>

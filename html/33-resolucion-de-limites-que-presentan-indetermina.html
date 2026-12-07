@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx1y658p-u5cc3ydue">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>3.3. Resolución de límites que presentan indeterminaciones III | Análisis I</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../idevices/form/form.js"></script><link rel="stylesheet" href="../idevices/form/form.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mx1y658p-u5cc3ydue" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Límites y continuidad: Cálculo de límites. Indeterminaciones</a>
+</li>
+<li> <a href="../html/1-algebra-de-limites.html" class="no-ch">1. Álgebra de límites</a>
+</li>
+<li> <a href="../html/2-propiedades-de-los-limites.html" class="daddy">2. Propiedades de los límites</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+<li class="current-page-parent"> <a href="../html/3-indeterminaciones.html" class="daddy">3.  Indeterminaciones</a>
+<ul class="other-section">
+<li> <a href="../html/31-resolucion-de-limites-que-presentan-indetermina.html" class="daddy">3.1. Resolución de límites que presentan indeterminaciones I \( \left( \dfrac{0}{0} \right) \)</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios-2.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/32-resolucion-de-limites-que-presentan-indetermina.html" class="daddy">3.2. Resolución de límites que presentan indeterminaciones II \( \left( \dfrac{\pm\infty}{\pm\infty} \right) \) </a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios-3.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+<li class="active"> <a href="../html/33-resolucion-de-limites-que-presentan-indetermina.html" class="active daddy">3.3. Resolución de límites que presentan indeterminaciones III</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios-4.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav><main id="page-mx1y658p-u5cc3ydue" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis I</p>
+<p class="package-subtitle">Límites y continuidad: Cálculo de límites. Indeterminaciones</p></div>
+<div class="page-header"><h1 class="page-title">3.3. Resolución de límites que presentan indeterminaciones III</h1></div>
+</header><div id="page-content-page-mx1y658p-u5cc3ydue" class="page-content">
+<article id="block-mx35xmp2-lwc1yveho" class="box sin-nada">
+<header class="box-head no-icon">
+<h1 class="box-title">Texto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796036792869-ptp0940j0" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796036792869-ptp0940j0&quot;}">
+<div class="exe-text-template">
+    <div style="border: 2px solid #007932; border-radius: 15px; overflow: hidden; margin: 20px auto; width: 100%; max-width: 880px; box-shadow: 0 6px 16px rgba(0, 121, 50, 0.1); font-family: 'Segoe UI', Arial, sans-serif; background-color: #ffffff;">
+<table style="width: 100%; border-collapse: collapse;">
+<thead>
+<tr style="background-color: #007932; color: #ffffff; text-align: center;">
+<th colspan="2" style="padding: 16px; font-size: 1.25em; font-weight: bold; letter-spacing: 0.3px; border-bottom: 1px solid rgba(255,255,255,0.25);">Órdenes de infinitos</th>
+</tr>
+<tr style="background-color: #15803d; color: #ffffff; text-align: center;">
+<th style="padding: 12px 16px; font-size: 1em; font-weight: 600; width: 42%; border-right: 1px solid rgba(255,255,255,0.25);">Criterio de comparación</th>
+<th style="padding: 12px 16px; font-size: 1em; font-weight: 600; width: 58%;">Expresión mediante límites</th>
+</tr>
+</thead>
+<tbody style="color: #1e293b; font-size: 0.98em;"><!-- Fila 1: Potencias de x -->
+<tr style="background-color: #ffffff;">
+<td style="padding: 16px; border-bottom: 1px solid #cbd5e1; border-right: 1px solid #e2e8f0; vertical-align: middle; line-height: 1.5;"><strong style="color: #064e3b;">Dadas dos potencias de \(\boldsymbol{x}\), la de mayor exponente es un infinito de orden superior.</strong></td>
+<td style="padding: 16px 20px; border-bottom: 1px solid #cbd5e1; vertical-align: middle; line-height: 2.6;">\(n &gt; k \Rightarrow \lim\limits_{x \to +\infty} \dfrac{x^n}{x^k} = \lim\limits_{x \to +\infty} x^{n-k} = +\infty\)<br />\(n &lt; k \Rightarrow \lim\limits_{x \to +\infty} \dfrac{x^n}{x^k} = \lim\limits_{x \to +\infty} \dfrac{1}{x^{k-n}} = 0\)</td>
+</tr>
+<!-- Fila 2: Exponenciales -->
+<tr style="background-color: #f0fdf4;">
+<td style="padding: 16px; border-bottom: 1px solid #cbd5e1; border-right: 1px solid #dcfce7; vertical-align: middle; line-height: 1.5;"><strong style="color: #064e3b;">Dadas dos funciones exponenciales de base mayor que 1, la de mayor base es un infinito de orden superior.</strong></td>
+<td style="padding: 16px 20px; border-bottom: 1px solid #cbd5e1; vertical-align: middle; line-height: 2.6;">\(a &gt; b &gt; 1 \Rightarrow \lim\limits_{x \to +\infty} \dfrac{a^x}{b^x} = +\infty\)<br />\(b &gt; a &gt; 1 \Rightarrow \lim\limits_{x \to +\infty} \dfrac{a^x}{b^x} = 0\)</td>
+</tr>
+<!-- Fila 3: Exponenciales frente a potencias -->
+<tr style="background-color: #ffffff;">
+<td style="padding: 16px; border-bottom: 1px solid #cbd5e1; border-right: 1px solid #e2e8f0; vertical-align: middle; line-height: 1.5;"><strong style="color: #064e3b;">Cualquier función exponencial de base mayor que 1 es un infinito de orden superior a cualquier potencia de \(\boldsymbol{x}\).</strong></td>
+<td style="padding: 16px 20px; border-bottom: 1px solid #cbd5e1; vertical-align: middle; line-height: 2.6;">\(a &gt; 1,\; n \in \mathbb{N} \Rightarrow \lim\limits_{x \to +\infty} \dfrac{a^x}{x^n} = +\infty\)<br />\(a &gt; 1,\; n \in \mathbb{N} \Rightarrow \lim\limits_{x \to +\infty} \dfrac{x^n}{a^x} = 0\)</td>
+</tr>
+<!-- Fila 4: Potencias frente a logaritmos -->
+<tr style="background-color: #f0fdf4;">
+<td style="padding: 16px; border-bottom: 1px solid #cbd5e1; border-right: 1px solid #dcfce7; vertical-align: middle; line-height: 1.5;"><strong style="color: #064e3b;">Las potencias de \(\boldsymbol{x}\) son infinitos de orden superior a las funciones logarítmicas.</strong></td>
+<td style="padding: 16px 20px; border-bottom: 1px solid #cbd5e1; vertical-align: middle; line-height: 2.6;">\(a &gt; 1,\; n \in \mathbb{N} \Rightarrow \lim\limits_{x \to +\infty} \dfrac{x^n}{\log_a(x)} = +\infty\)<br />\(a &gt; 1,\; n \in \mathbb{N} \Rightarrow \lim\limits_{x \to +\infty} \dfrac{\log_a(x)}{x^n} = 0\)</td>
+</tr>
+<!-- Fila 5: Mismo orden -->
+<tr style="background-color: #ffffff;">
+<td style="padding: 16px; border-bottom: 2px solid #007932; border-right: 1px solid #e2e8f0; vertical-align: middle; line-height: 1.5;"><strong style="color: #064e3b;">Dos polinomios del mismo grado o dos exponenciales de la misma base son infinitos del mismo orden.</strong></td>
+<td style="padding: 16px 20px; border-bottom: 2px solid #007932; vertical-align: middle; line-height: 2.6;">\(\lim\limits_{x \to +\infty} \dfrac{ax^n}{bx^n} = \lim\limits_{x \to +\infty} \dfrac{a}{b} = \dfrac{a}{b} \quad (b \neq 0)\)<br />\(\lim\limits_{x \to +\infty} \dfrac{c \cdot a^x}{d \cdot a^x} = \dfrac{c}{d} \quad (a &gt; 1,\; d \neq 0)\)</td>
+</tr>
+</tbody>
+<tfoot>
+<tr style="background-color: #d3fada; text-align: center;">
+<td colspan="2" style="padding: 18px 16px; color: #007932;">
+<div style="font-size: 0.92em; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Jerarquía de infinitos \(\boldsymbol{(k &gt; 0)}\)</div>
+<div style="font-size: 1.5em; font-weight: bold; color: #064e3b;">\(\ln(x) \ll x^k \ll e^x\)</div>
+</td>
+</tr>
+</tfoot>
+</table>
+</div>
+</div>
+</div>
+</div>
+</article><article id="block-mx1y658t-4dkcv4sys" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_udl_eng_aprenderaprender.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Regla para el cociente de funciones</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx1y658t-w6bw02lv1" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx1y658t-w6bw02lv1&quot;}">
+<div class="exe-text-template">
+    <p>Si \(\displaystyle\lim_{x \to \infty}f(x)=\pm\infty\) y \(\displaystyle\lim_{x \to \infty}g(x)=\pm\infty\) ,  se tienen los siguientes resultados para el cociente de funciones:</p>
+<table border="0" style="width: 100%;">
+<tbody>
+<tr>
+<td style="width: 3.6%;"></td>
+<td style="width: 96.4%;">
+<ul>
+<li style="text-align: left;">
+<p>Si \(f(x)\) es un infinito de <strong>orden superior</strong> a \(g(x)\), \( \Rightarrow \displaystyle\lim_{x \to \infty}\dfrac{f(x)}{g(x)}=\pm\infty\)  </p>
+</li>
+<li style="text-align: left;">
+<p>Si \(f(x)\) es un infinito de <strong>orden inferior</strong> a \(g(x)\), \( \Rightarrow \displaystyle\lim_{x \to \infty}\dfrac{f(x)}{g(x)}=0\) </p>
+</li>
+<li style="text-align: left;">
+<p>Si \(f(x)\) es un infinito de <strong>igual orden</strong> a \(g(x)\), \(\Rightarrow \displaystyle\lim_{x \to \infty}\dfrac{f(x)}{g(x)}=c, \quad c\in\mathbb{R}-\{0\}\) </p>
+</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+<p> </p>
+</div>
+</div>
+</div>
+</article><article id="block-mx35e0vi-7wdsf6nv5" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796035878126-9lkt3fsuj" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796035878126-9lkt3fsuj&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0; margin-bottom: 10px;">Indica el límite, cuando \(x \to +\infty\), de las siguientes expresiones:</p>
+<ol style="margin-top: 0; margin-bottom: 0; padding-left: 22px;">
+<li style="margin-bottom: 8px;">\(f(x) = x^2 - \sqrt[3]{2x^2 + 4}\)</li>
+<li style="margin-bottom: 0;">\(g(x) = x^3 - 2^x\)</li>
+</ol>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Cálculo de \(\displaystyle \lim_{x \to +\infty} \left(x^2 - \sqrt[3]{2x^2 + 4}\right)\)</h4>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Identificamos el tipo de indeterminación</strong></p>
+<p>Al sustituir \(x\) por \(+\infty\), ambos términos tienden a \(+\infty\), por lo que aparece una indeterminación de tipo resta de infinitos:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ \lim_{x \to +\infty} \left(x^2 - \sqrt[3]{2x^2 + 4}\right) = (+\infty)^2 - \sqrt[3]{2(+\infty)^2 + 4} = \big[+\infty - \infty\big] \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Comparamos los grados de cada expresión</strong></p>
+<p>Analizamos el grado efectivo de cada término:</p>
+<ul style="margin-top: 6px; margin-bottom: 6px;">
+<li>El polinomio \(x^2\) tiene <strong>grado \(2\)</strong>.</li>
+<li>El radical \(\sqrt[3]{2x^2 + 4}\) se comporta en el infinito como \(\sqrt[3]{2x^2} = \sqrt[3]{2}\,x^{2/3}\), por lo que tiene <strong>grado \(\dfrac{2}{3}\)</strong>.</li>
+</ul>
+<p style="margin-bottom: 0;">Como el primer término tiene mayor grado \(\left(2 &gt; \dfrac{2}{3}\right)\), crece mucho más rápido que el segundo y domina la resta con signo positivo.</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>3. Justificación formal (sacando factor común \(\boldsymbol{x^2}\))</strong></p>
+<p>Podemos comprobarlo rigurosamente sacando factor común el término de mayor grado (\(x^2\); al entrar en la raíz cúbica lo hace elevado al cubo, es decir, como \((x^2)^3 = x^6\)):</p>
+<p style="text-align: center; margin-bottom: 0;">\[ \lim_{x \to +\infty} x^2 \left(1 - \frac{\sqrt[3]{2x^2 + 4}}{x^2}\right) = \lim_{x \to +\infty} x^2 \left(1 - \sqrt[3]{\frac{2}{x^4} + \frac{4}{x^6}}\right) = (+\infty) \cdot (1 - 0) = \boldsymbol{+\infty} \]</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 24px 0; text-align: center; color: #0d47a1;"><strong>Solución apartado 1:</strong> \(\boldsymbol{\displaystyle \lim_{x \to +\infty} \left(x^2 - \sqrt[3]{2x^2 + 4}\right) = +\infty}\)</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Cálculo de \(\displaystyle \lim_{x \to +\infty} \left(x^3 - 2^x\right)\)</h4>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Identificamos el tipo de indeterminación</strong></p>
+<p>Al sustituir \(x\) por \(+\infty\), volvemos a obtener una indeterminación del tipo \([\infty - \infty]\):</p>
+<p style="text-align: center; margin-bottom: 0;">\[ \lim_{x \to +\infty} \left(x^3 - 2^x\right) = (+\infty)^3 - 2^{+\infty} = \big[+\infty - \infty\big] \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Comparamos los órdenes de infinitud (jerarquía de infinitos)</strong></p>
+<p>Estamos ante la diferencia entre una <strong>función polinómica</strong> (\(x^3\)) y una <strong>función exponencial</strong> de base mayor que \(1\) (\(2^x\)). Por la jerarquía de infinitos cuando \(x \to +\infty\), el infinito de la exponencial es de <strong>orden mayor</strong> que el del polinomio.</p>
+<p>Podemos justificarlo formalmente sacando factor común \(2^x\):</p>
+<p style="text-align: center;">\[ \lim_{x \to +\infty} \left(x^3 - 2^x\right) = \lim_{x \to +\infty} 2^x \left(\frac{x^3}{2^x} - 1\right) \]</p>
+<p>Como \(\displaystyle \lim_{x \to +\infty} \frac{x^3}{2^x} = 0\) (ya que la exponencial crece mucho más rápido que el polinomio), obtenemos:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ (+\infty) \cdot (0 - 1) = (+\infty) \cdot (-1) = \boldsymbol{-\infty} \]</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Solución apartado 2:</strong> \(\boldsymbol{\displaystyle \lim_{x \to +\infty} \left(x^3 - 2^x\right) = -\infty}\)</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx1y658t-hyjk4sj7i" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_udl_eng_aprenderaprender.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Otros tipos de funciones</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx1y658t-49obxst36" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx1y658t-49obxst36&quot;}">
+<div class="exe-text-template">
+    <p style="text-align: justify;">Ahora bien, podemos encontrarnos con funciones que no sean polinomios ó funciones radicales. En ocasiones, deberemos calcular límites donde aparezcan fracciones algebraicas, como en el caso siguiente:</p>
+<div style="text-align: center;" align="left">\(\lim\limits_{x \to +\infty} \left( \dfrac{4x^2 - 2x - 1}{x+2} - 4x \right)\)</div>
+<div style="text-align: center;" align="left"><br /></div>
+<p align="justify" style="text-align: justify;">Aquí nos encontramos con dos infinitos pero no sabemos cuál es mayor. Para determinar el límite de la función, <strong>debemos realizar las operaciones algebraicas correspondientes</strong> para poder determinar el límite. Veamos este caso</p>
+<p align="justify" style="text-align: center;">\(\lim\limits_{x \to +\infty} \left( \dfrac{4x^2 - 2x - 1}{x+2} - 4x \right) = \lim\limits_{x \to +\infty} \left( \dfrac{4x^2 - 2x - 1 - 4x(x+2)}{x+2} \right) =\)</p>
+<p align="justify" style="text-align: center;">\(=\lim\limits_{x \to +\infty} \left( \dfrac{4x^2 - 2x - 1 - 4x^2 - 8x}{x+2} \right) = \lim\limits_{x \to +\infty} \left( \dfrac{-10x - 1}{x+2} \right) = -10\)</p>
+<p style="text-align: center;"><br /></p>
+<div style="text-align: center;" align="center"><br /></div>
+<p> </p>
+</div>
+</div>
+</div>
+</article><article id="block-mx1y658t-b1m42hefe" class="box caja-morada boton-morado">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_formulario.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Selecciona</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx1y658t-nqshgap48" class="idevice_node form" data-idevice-path="../idevices/form/" data-idevice-type="form" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx1y658t-nqshgap48&quot;,&quot;evaluation&quot;:false,&quot;evaluationID&quot;:&quot;&quot;,&quot;passScoreMode&quot;:&quot;global&quot;,&quot;passScoreCustom&quot;:5,&quot;repeatActivity&quot;:true,&quot;isScorm&quot;:0,&quot;textButtonScorm&quot;:&quot;Guardar la puntuación&quot;,&quot;weighted&quot;:100,&quot;msgs&quot;:{&quot;msgScoreScorm&quot;:&quot;La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.&quot;,&quot;msgYouScore&quot;:&quot;Tu puntuación es&quot;,&quot;msgEndGameScore&quot;:&quot;Comience la partida antes de guardar la puntuación.&quot;,&quot;msgScore&quot;:&quot;Puntuación&quot;,&quot;msgWeight&quot;:&quot;Peso&quot;,&quot;msgYouLastScore&quot;:&quot;La última puntuación guardada es&quot;,&quot;msgOnlySaveScore&quot;:&quot;¡Solo puede guardar la puntuación una vez!&quot;,&quot;msgOnlySave&quot;:&quot;Solo puede guardar una vez&quot;,&quot;msgOnlySaveAuto&quot;:&quot;Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.&quot;,&quot;msgSaveAuto&quot;:&quot;Su puntuación se guardará automáticamente después de cada pregunta.&quot;,&quot;msgSeveralScore&quot;:&quot;Puede guardar la puntuación tantas veces como quiera&quot;,&quot;msgPlaySeveralTimes&quot;:&quot;Puede realizar esta actividad cuantas veces quiera&quot;,&quot;msgActityComply&quot;:&quot;Ya ha realizado esta actividad.&quot;,&quot;msgUncompletedActivity&quot;:&quot;Actividad no completada&quot;,&quot;msgSuccessfulActivity&quot;:&quot;Actividad superada. Puntuación: %s&quot;,&quot;msgUnsuccessfulActivity&quot;:&quot;Actividad no superada. Puntuación: %s&quot;,&quot;msgPassScore&quot;:&quot;Puntuación mínima necesaria para aprobar esta actividad: %s&quot;,&quot;msgTypeGame&quot;:&quot;Formulario&quot;,&quot;msgStartGame&quot;:&quot;Pulsa aquí para empezar&quot;,&quot;msgTime&quot;:&quot;Tiempo por pregunta&quot;,&quot;msgSaveScore&quot;:&quot;Guardar la puntuación&quot;,&quot;msgResult&quot;:&quot;Resultado&quot;,&quot;msgCheck&quot;:&quot;Comprobar&quot;,&quot;msgReset&quot;:&quot;Reiniciar&quot;,&quot;msgShowAnswers&quot;:&quot;Mostrar respuestas&quot;,&quot;msgTestResultPass&quot;:&quot;¡Felicidades! Has pasado la prueba&quot;,&quot;msgTestResultNotPass&quot;:&quot;Lo siento. Has fallado la prueba&quot;,&quot;msgTrueFalseHelp&quot;:&quot;Di si la afirmación es verdadera o falsa&quot;,&quot;msgDropdownHelp&quot;:&quot;Elige la respuesta correcta entre las opciones propuestas&quot;,&quot;msgFillHelp&quot;:&quot;Rellena los espacios en blanco con la palabra apropiada&quot;,&quot;msgSingleSelectionHelp&quot;:&quot;Opción múltiple con solo una respuesta correcta&quot;,&quot;msgMultipleSelectionHelp&quot;:&quot;Opción múltiple con varias respuestas correctas&quot;,&quot;msgPlayStart&quot;:&quot;Pulsa aquí para empezar&quot;,&quot;msgTrue&quot;:&quot;Verdadero&quot;,&quot;msgFalse&quot;:&quot;Falso&quot;,&quot;msgNext&quot;:&quot;Siguiente&quot;,&quot;msgPrevious&quot;:&quot;Anterior&quot;,&quot;msgSuggestion&quot;:&quot;Sugerencia&quot;,&quot;msgOk&quot;:&quot;Correcto&quot;,&quot;msgKO&quot;:&quot;Incorrecto&quot;,&quot;msgHide&quot;:&quot;Ocultar&quot;},&quot;id&quot;:&quot;idevice-mx1y658t-nqshgap48&quot;,&quot;questionsRandom&quot;:false,&quot;percentageQuestions&quot;:&quot;100&quot;,&quot;time&quot;:&quot;0&quot;,&quot;eXeFormInstructions&quot;:&quot;&lt;p&gt;Calcula el límite de la siguiente función:&lt;/p&gt;&quot;,&quot;questionsData&quot;:[{&quot;id&quot;:&quot;1796046947314-U6BFY&quot;,&quot;activityType&quot;:&quot;selection&quot;,&quot;baseText&quot;:&quot;&lt;p&gt;\\[\\lim\\limits_{x \\to +\\infty} \\left(\\dfrac{2x^2-6x-3}{x-3}-2x \\right)\\]&lt;/p&gt;&quot;,&quot;feedbackRight&quot;:&quot;&quot;,&quot;feedbackWrong&quot;:&quot;&quot;,&quot;suggestion&quot;:&quot;&quot;,&quot;wrongAnswersValue&quot;:&quot;&quot;,&quot;selectionType&quot;:&quot;single&quot;,&quot;answers&quot;:[{&quot;0&quot;:true,&quot;1&quot;:&quot;\\(0\\)&quot;},{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(-3\\)&quot;},{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(+\\infty\\)&quot;},{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(-\\infty\\)&quot;}],&quot;answer&quot;:&quot;1&quot;,&quot;capitalization&quot;:false,&quot;strict&quot;:false,&quot;order&quot;:0,&quot;customScore&quot;:1,&quot;time&quot;:0}],&quot;addBtnAnswers&quot;:true,&quot;eXeIdeviceTextAfter&quot;:&quot;&quot;,&quot;showSlider&quot;:false}" data-idevice-template="form.html">
+<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-mx1y658t-nqshgap48" data-evaluationb="false" data-evaluationid=""></div>
+            <div id="frmMainContainer-idevice-mx1y658t-nqshgap48" class="form-IDevice" data-id="idevice-mx1y658t-nqshgap48">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Calcula el límite de la siguiente función:</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-mx1y658t-nqshgap48">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-mx1y658t-nqshgap48" style="display:none;">
+                      <button  id="frmStartGame-idevice-mx1y658t-nqshgap48" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-mx1y658t-nqshgap48" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-mx1y658t-nqshgap48" > </div>
+                        <div id="frmCover-idevice-mx1y658t-nqshgap48" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-mx1y658t-nqshgap48" class="form-results-container inline">
+                        <div id="form-score-idevice-mx1y658t-nqshgap48" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-mx1y658t-nqshgap48" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-mx1y658t-nqshgap48" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="idevice-mx1y658t-nqshgap48" />
+                        <input id="form-button-reset-idevice-mx1y658t-nqshgap48" type="button" value="Reiniciar"
+                            data-id="idevice-mx1y658t-nqshgap48" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-mx1y658t-nqshgap48" class="btn btn-primary" type="button" value="Mostrar respuestas"
+                            data-id="idevice-mx1y658t-nqshgap48" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>
+</div>
+</div>
+</article><article id="block-mx1y658t-wv0d2xvj3" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_udl_eng_aprenderaprender.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Método de multiplicar por el conjugado</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx1y658t-63gerwp7v" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx1y658t-63gerwp7v&quot;}">
+<div class="exe-text-template">
+    <p>De forma análoga, nos encontramos con diferencias de radicales y polinomios, ambos del mismo grado o de dos radicales.</p>
+<p>En esos casos, para resolver el límite \(\displaystyle\lim_{x \to +\infty}\left(f(x)-g(x)\right)\) , debemos multiplicar y dividir por \(\left(f(x)+g(x)\right)\), para que desaparezcan las diferencias de raíces. </p>
+</div>
+</div>
+</div>
+</article><article id="block-mx35iptj-nbfaxgxwf" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796036097078-4eo3zy1n9" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796036097078-4eo3zy1n9&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Calcula el siguiente límite en el infinito:</p>
+<p style="text-align: center; margin: 12px 0 4px 0;">\[ \lim_{x \to +\infty} \left( \sqrt{x^2 - x} - x \right) \]</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">Resolución de la indeterminación \([\infty - \infty]\) con radicales</h4>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Identificamos el tipo de indeterminación</strong></p>
+<p>Al sustituir \(x\) por \(+\infty\), tanto el radical \(\sqrt{x^2 - x}\) como \(x\) tienden a \(+\infty\), por lo que obtenemos una indeterminación de tipo resta de infinitos:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ \lim_{x \to +\infty} \left( \sqrt{x^2 - x} - x \right) = \sqrt{(+\infty)^2 - (+\infty)} - (+\infty) = \big[+\infty - \infty\big] \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Multiplicamos y dividimos por el conjugado</strong></p>
+<p>Para eliminar la raíz cuadrada de la resta, multiplicamos y dividimos por su expresión conjugada \(\left(\sqrt{x^2 - x} + x\right)\) y aplicamos la identidad notable \((a - b)(a + b) = a^2 - b^2\):</p>
+<p style="text-align: center;">\[ \lim_{x \to +\infty} \left( \sqrt{x^2 - x} - x \right) \cdot \frac{\sqrt{x^2 - x} + x}{\sqrt{x^2 - x} + x} = \lim_{x \to +\infty} \frac{\left(\sqrt{x^2 - x}\right)^2 - x^2}{\sqrt{x^2 - x} + x} \]</p>
+<p>Simplificamos la raíz cuadrada al cuadrado y operamos en el numerador:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ \lim_{x \to +\infty} \frac{x^2 - x - x^2}{\sqrt{x^2 - x} + x} = \lim_{x \to +\infty} \frac{-x}{\sqrt{x^2 - x} + x} \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>3. Resolvemos la nueva indeterminación \(\left[\frac{\infty}{\infty}\right]\)</strong></p>
+<p>Ahora tenemos un cociente del tipo \(\left[\frac{-\infty}{+\infty}\right]\). Para resolverlo de forma rigurosa, dividimos todos los términos del numerador y del denominador entre la mayor potencia de \(x\), que es \(x\) (como \(x \to +\infty\), \(x &gt; 0\) y al entrar en la raíz cuadrada lo hace como \(x^2\)):</p>
+<p style="text-align: center;">\[ \lim_{x \to +\infty} \frac{\dfrac{-x}{x}}{\sqrt{\dfrac{x^2 - x}{x^2}} + \dfrac{x}{x}} = \lim_{x \to +\infty} \frac{-1}{\sqrt{1 - \dfrac{1}{x}} + 1} \]</p>
+<p>Evaluamos el límite recordando que \(\dfrac{1}{+\infty} = 0\):</p>
+<p style="text-align: center;">\[ \frac{-1}{\sqrt{1 - 0} + 1} = \frac{-1}{1 + 1} = \boldsymbol{-\frac{1}{2}} \]</p>
+<p style="margin-bottom: 0;"><em>Regla práctica (términos dominantes):</em> cuando \(x \to +\infty\), \(\sqrt{x^2 - x}\) se comporta como \(\sqrt{x^2} = x\), por lo que el límite es equivalente a \(\displaystyle \lim_{x \to +\infty} \frac{-x}{x + x} = \lim_{x \to +\infty} \frac{-x}{2x} = \boldsymbol{-\frac{1}{2}}\).</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Solución final:</strong> \(\boldsymbol{\displaystyle \lim_{x \to +\infty} \left( \sqrt{x^2 - x} - x \right) = -\frac{1}{2}}\)</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx3c4xw9-mmwfwnvks" class="box caja-morada boton-morado">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_formulario.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Selecciona</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx3c4xw9-k1jxmlbed" class="idevice_node form" data-idevice-path="../idevices/form/" data-idevice-type="form" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx3c4xw9-k1jxmlbed&quot;,&quot;evaluation&quot;:false,&quot;evaluationID&quot;:&quot;&quot;,&quot;passScoreMode&quot;:&quot;global&quot;,&quot;passScoreCustom&quot;:5,&quot;repeatActivity&quot;:true,&quot;isScorm&quot;:0,&quot;textButtonScorm&quot;:&quot;Guardar la puntuación&quot;,&quot;weighted&quot;:100,&quot;msgs&quot;:{&quot;msgScoreScorm&quot;:&quot;La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.&quot;,&quot;msgYouScore&quot;:&quot;Tu puntuación es&quot;,&quot;msgEndGameScore&quot;:&quot;Comience la partida antes de guardar la puntuación.&quot;,&quot;msgScore&quot;:&quot;Puntuación&quot;,&quot;msgWeight&quot;:&quot;Peso&quot;,&quot;msgYouLastScore&quot;:&quot;La última puntuación guardada es&quot;,&quot;msgOnlySaveScore&quot;:&quot;¡Solo puede guardar la puntuación una vez!&quot;,&quot;msgOnlySave&quot;:&quot;Solo puede guardar una vez&quot;,&quot;msgOnlySaveAuto&quot;:&quot;Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.&quot;,&quot;msgSaveAuto&quot;:&quot;Su puntuación se guardará automáticamente después de cada pregunta.&quot;,&quot;msgSeveralScore&quot;:&quot;Puede guardar la puntuación tantas veces como quiera&quot;,&quot;msgPlaySeveralTimes&quot;:&quot;Puede realizar esta actividad cuantas veces quiera&quot;,&quot;msgActityComply&quot;:&quot;Ya ha realizado esta actividad.&quot;,&quot;msgUncompletedActivity&quot;:&quot;Actividad no completada&quot;,&quot;msgSuccessfulActivity&quot;:&quot;Actividad superada. Puntuación: %s&quot;,&quot;msgUnsuccessfulActivity&quot;:&quot;Actividad no superada. Puntuación: %s&quot;,&quot;msgPassScore&quot;:&quot;Puntuación mínima necesaria para aprobar esta actividad: %s&quot;,&quot;msgTypeGame&quot;:&quot;Formulario&quot;,&quot;msgStartGame&quot;:&quot;Pulsa aquí para empezar&quot;,&quot;msgTime&quot;:&quot;Tiempo por pregunta&quot;,&quot;msgSaveScore&quot;:&quot;Guardar la puntuación&quot;,&quot;msgResult&quot;:&quot;Resultado&quot;,&quot;msgCheck&quot;:&quot;Comprobar&quot;,&quot;msgReset&quot;:&quot;Reiniciar&quot;,&quot;msgShowAnswers&quot;:&quot;Mostrar respuestas&quot;,&quot;msgTestResultPass&quot;:&quot;¡Felicidades! Has pasado la prueba&quot;,&quot;msgTestResultNotPass&quot;:&quot;Lo siento. Has fallado la prueba&quot;,&quot;msgTrueFalseHelp&quot;:&quot;Di si la afirmación es verdadera o falsa&quot;,&quot;msgDropdownHelp&quot;:&quot;Elige la respuesta correcta entre las opciones propuestas&quot;,&quot;msgFillHelp&quot;:&quot;Rellena los espacios en blanco con la palabra apropiada&quot;,&quot;msgSingleSelectionHelp&quot;:&quot;Opción múltiple con solo una respuesta correcta&quot;,&quot;msgMultipleSelectionHelp&quot;:&quot;Opción múltiple con varias respuestas correctas&quot;,&quot;msgPlayStart&quot;:&quot;Pulsa aquí para empezar&quot;,&quot;msgTrue&quot;:&quot;Verdadero&quot;,&quot;msgFalse&quot;:&quot;Falso&quot;,&quot;msgNext&quot;:&quot;Siguiente&quot;,&quot;msgPrevious&quot;:&quot;Anterior&quot;,&quot;msgSuggestion&quot;:&quot;Sugerencia&quot;,&quot;msgOk&quot;:&quot;Correcto&quot;,&quot;msgKO&quot;:&quot;Incorrecto&quot;,&quot;msgHide&quot;:&quot;Ocultar&quot;},&quot;id&quot;:&quot;idevice-mx3c4xw9-k1jxmlbed&quot;,&quot;questionsRandom&quot;:false,&quot;percentageQuestions&quot;:&quot;100&quot;,&quot;time&quot;:&quot;0&quot;,&quot;eXeFormInstructions&quot;:&quot;&lt;p&gt;Calcula el límite de la siguiente función:&lt;/p&gt;&quot;,&quot;questionsData&quot;:[{&quot;id&quot;:&quot;1796046947314-U6BFY&quot;,&quot;activityType&quot;:&quot;selection&quot;,&quot;baseText&quot;:&quot;&lt;p&gt;\\[\\lim\\limits_{x \\to +\\infty} \\dfrac{\\sqrt{x+1}-2}{\\sqrt{x+6}-3} \\]&lt;/p&gt;&quot;,&quot;feedbackRight&quot;:&quot;&quot;,&quot;feedbackWrong&quot;:&quot;&quot;,&quot;suggestion&quot;:&quot;&quot;,&quot;wrongAnswersValue&quot;:&quot;&quot;,&quot;selectionType&quot;:&quot;single&quot;,&quot;answers&quot;:[{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(0\\)&quot;},{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(+\\infty\\)&quot;},{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(\\dfrac{3}{2}\\)&quot;},{&quot;0&quot;:true,&quot;1&quot;:&quot;\\(1\\)&quot;}],&quot;answer&quot;:&quot;1&quot;,&quot;capitalization&quot;:false,&quot;strict&quot;:false,&quot;order&quot;:0,&quot;customScore&quot;:1,&quot;time&quot;:0}],&quot;addBtnAnswers&quot;:true,&quot;eXeIdeviceTextAfter&quot;:&quot;&quot;,&quot;showSlider&quot;:false}" data-idevice-template="form.html">
+<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-mx3c4xw9-k1jxmlbed" data-evaluationb="false" data-evaluationid=""></div>
+            <div id="frmMainContainer-idevice-mx3c4xw9-k1jxmlbed" class="form-IDevice" data-id="idevice-mx3c4xw9-k1jxmlbed">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Calcula el límite de la siguiente función:</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-mx3c4xw9-k1jxmlbed">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-mx3c4xw9-k1jxmlbed" style="display:none;">
+                      <button  id="frmStartGame-idevice-mx3c4xw9-k1jxmlbed" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-mx3c4xw9-k1jxmlbed" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-mx3c4xw9-k1jxmlbed" > </div>
+                        <div id="frmCover-idevice-mx3c4xw9-k1jxmlbed" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-mx3c4xw9-k1jxmlbed" class="form-results-container inline">
+                        <div id="form-score-idevice-mx3c4xw9-k1jxmlbed" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-mx3c4xw9-k1jxmlbed" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-mx3c4xw9-k1jxmlbed" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="idevice-mx3c4xw9-k1jxmlbed" />
+                        <input id="form-button-reset-idevice-mx3c4xw9-k1jxmlbed" type="button" value="Reiniciar"
+                            data-id="idevice-mx3c4xw9-k1jxmlbed" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-mx3c4xw9-k1jxmlbed" class="btn btn-primary" type="button" value="Mostrar respuestas"
+                            data-id="idevice-mx3c4xw9-k1jxmlbed" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>
+</div>
+</div>
+</article><article id="block-mx1y658t-zgedk8xz2" class="box no-header sin-titulo">
+<header class="box-head no-icon">
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx1y658t-xbg1g2zic" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx1y658t-xbg1g2zic&quot;}">
+<div class="exe-text-template">
+    <p>A veces este método de multiplicar por el conjugado (la misma expresión con signo más) se puede utilizar aunque no se trate de un límite hacia el infinito.</p>
+</div>
+</div>
+</div>
+</article><article id="block-mx35lz5s-v5kvpycan" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796036249152-osdnin83p" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796036249152-osdnin83p&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Halla el valor del siguiente límite:</p>
+<p style="text-align: center; margin: 12px 0 4px 0;">\[\lim_{x \to 2} \frac{\sqrt{x + 2} - 2}{x - 2}\]</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">Resolución de la indeterminación \(\left[\frac{0}{0}\right]\) con radicales</h4>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Sustituimos directamente \(\boldsymbol{x = 2}\)</strong></p>
+<p>Al evaluar el límite en \(x = 2\), tanto el numerador como el denominador se anulan:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ \lim_{x \to 2} \frac{\sqrt{x + 2} - 2}{x - 2} = \frac{\sqrt{2 + 2} - 2}{2 - 2} = \frac{\sqrt{4} - 2}{0} = \left[\frac{0}{0}\right] \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Multiplicamos y dividimos por el conjugado del numerador</strong></p>
+<p>Como aparece una raíz cuadrada en el numerador, multiplicamos numerador y denominador por su expresión conjugada \(\left(\sqrt{x + 2} + 2\right)\) y aplicamos la identidad notable suma por diferencia, \((a - b)(a + b) = a^2 - b^2\), para eliminar el radical:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ \lim_{x \to 2} \frac{\left(\sqrt{x + 2} - 2\right)\left(\sqrt{x + 2} + 2\right)}{(x - 2)\left(\sqrt{x + 2} + 2\right)} = \lim_{x \to 2} \frac{\left(\sqrt{x + 2}\right)^2 - 2^2}{(x - 2)\left(\sqrt{x + 2} + 2\right)} = \lim_{x \to 2} \frac{x + 2 - 4}{(x - 2)\left(\sqrt{x + 2} + 2\right)} \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>3. Simplificamos el factor común \(\boldsymbol{(x - 2)}\)</strong></p>
+<p>Operamos en el numerador y cancelamos el factor \((x - 2)\) que causaba la indeterminación (recuerda no desarrollar el denominador para que sea inmediato simplificar):</p>
+<p style="text-align: center; margin-bottom: 0;">\[ \lim_{x \to 2} \frac{\cancel{x - 2}}{\cancel{(x - 2)}\left(\sqrt{x + 2} + 2\right)} = \lim_{x \to 2} \frac{1}{\sqrt{x + 2} + 2} \]</p>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>4. Evaluamos el límite simplificado</strong></p>
+<p style="text-align: center; margin-bottom: 0;">\[ \lim_{x \to 2} \frac{1}{\sqrt{x + 2} + 2} = \frac{1}{\sqrt{2 + 2} + 2} = \frac{1}{\sqrt{4} + 2} = \frac{1}{2 + 2} = \boldsymbol{\frac{1}{4}} \]</p>
+</div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Solución final:</strong> \(\boldsymbol{\displaystyle \lim_{x \to 2} \frac{\sqrt{x + 2} - 2}{x - 2} = \frac{1}{4}}\)</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/ejercicios-3.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/ejercicios-4.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

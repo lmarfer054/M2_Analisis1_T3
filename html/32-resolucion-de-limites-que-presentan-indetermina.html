@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx1y658p-p9h2969vh">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>3.2. Resolución de límites que presentan indeterminaciones II \( \left( \dfrac{\pm\infty}{\pm\infty} \right) \) | Análisis I</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../idevices/form/form.js"></script><link rel="stylesheet" href="../idevices/form/form.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mx1y658p-p9h2969vh" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Límites y continuidad: Cálculo de límites. Indeterminaciones</a>
+</li>
+<li> <a href="../html/1-algebra-de-limites.html" class="no-ch">1. Álgebra de límites</a>
+</li>
+<li> <a href="../html/2-propiedades-de-los-limites.html" class="daddy">2. Propiedades de los límites</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+<li class="current-page-parent"> <a href="../html/3-indeterminaciones.html" class="daddy">3.  Indeterminaciones</a>
+<ul class="other-section">
+<li> <a href="../html/31-resolucion-de-limites-que-presentan-indetermina.html" class="daddy">3.1. Resolución de límites que presentan indeterminaciones I \( \left( \dfrac{0}{0} \right) \)</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios-2.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+<li class="active"> <a href="../html/32-resolucion-de-limites-que-presentan-indetermina.html" class="active daddy">3.2. Resolución de límites que presentan indeterminaciones II \( \left( \dfrac{\pm\infty}{\pm\infty} \right) \) </a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios-3.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+<li> <a href="../html/33-resolucion-de-limites-que-presentan-indetermina.html" class="daddy">3.3. Resolución de límites que presentan indeterminaciones III</a>
+<ul class="other-section">
+<li> <a href="../html/ejercicios-4.html" class="no-ch">Ejercicios</a>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</nav><main id="page-mx1y658p-p9h2969vh" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis I</p>
+<p class="package-subtitle">Límites y continuidad: Cálculo de límites. Indeterminaciones</p></div>
+<div class="page-header"><h1 class="page-title">3.2. Resolución de límites que presentan indeterminaciones II \( \left( \dfrac{\pm\infty}{\pm\infty} \right) \) </h1></div>
+</header><div id="page-content-page-mx1y658p-p9h2969vh" class="page-content">
+<article id="block-mx1y658s-cdd8v412i" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_udl_eng_aprenderaprender.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Procedimiento para su estudio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx1y658s-hh2rfkd3v" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx1y658s-hh2rfkd3v&quot;}">
+<div class="exe-text-template">
+    <table border="0" cellpadding="10" style="width: 100.015%; background-color: #bfedd2;">
+<tbody>
+<tr>
+<td style="width: 99.925%;">Para resolver una indeterminación donde intervengan fracciones algebraicas, <strong><span style="color: #007632;">debemos fijarnos en los exponentes de mayor grado</span></strong> de cada expresión algebraica.</td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<p>Sea \(f(x) = \dfrac{a_1 x^p + a_2 x^{p-1} + \dots}{b_1 x^q + b_2 x^{q-1} + \dots}\), entonces esta función tendrá en el infinito el mismo comportamiento que \(\dfrac{a_1 x^p}{b_1 x^q}\)</p>
+<p>Así</p>
+<p>\(\lim\limits_{x\to +\infty}f(x)=\left\{\begin{array}{l}<br />\text{si } p\gt q \longrightarrow \lim\limits_{x\to +\infty}f(x)= \pm \infty \longrightarrow \left\{\begin{array}{l}<br />\text{si } sg(a_1)=sg(b_1)\longrightarrow \lim\limits_{x\to +\infty}f(x)= + \infty \\<br />\text{si } sg(a_1) \neq sg(b_1) \longrightarrow \lim\limits_{x\to +\infty}f(x)= - \infty<br />\end{array}\right. \\[12pt]<br />\text{si } p=q \longrightarrow \lim\limits_{x\to +\infty}f(x)=\dfrac{a_1}{b_1} \\[12pt]<br />\text{si } p\lt q \longrightarrow \lim\limits_{x\to +\infty}f(x)=0<br />\end{array}\right.\)</p>
+<p>\(\lim\limits_{x\to -\infty}f(x)=\left\{\begin{array}{l}<br />\text{si } p\gt q \longrightarrow \lim\limits_{x\to -\infty}f(x)= \pm \infty \longrightarrow \left\{\begin{array}{r}<br />\text{si } p, q \text{ tienen igual paridad } \left\{\begin{array}{l}<br />\text{si } sg(a_1)=sg(b_1)\longrightarrow \lim\limits_{x\to -\infty}f(x)= + \infty \\<br />\text{si } sg(a_1) \neq sg(b_1) \longrightarrow \lim\limits_{x\to -\infty}f(x)= - \infty<br />\end{array}\right. \\[12pt]<br />\text{si } p, q \text{ tienen distinta paridad } \left\{\begin{array}{l}<br />\text{si } sg(a_1)=sg(b_1)\longrightarrow \lim\limits_{x\to -\infty}f(x)= - \infty \\<br />\text{si } sg(a_1) \neq sg(b_1) \longrightarrow \lim\limits_{x\to -\infty}f(x)= + \infty<br />\end{array}\right.<br />\end{array}\right. \\[12pt]<br />\text{si } p=q \longrightarrow \lim\limits_{x\to -\infty}f(x)=\dfrac{a_1}{b_1} \\[12pt]<br />\text{si } p\lt q \longrightarrow \lim\limits_{x\to -\infty}f(x)=0<br />\end{array}\right.\) <br /> </p>
+</div>
+</div>
+</div>
+</article><article id="block-mx2a1fsb-5igocqiq1" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795983222826-azjyb7igh" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1795983222826-azjyb7igh&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><p>Calcula el siguiente límite: \[ \lim_{x \to +\infty} \dfrac{2x + 1}{x} \cdot \dfrac{x}{x^2 + 1} \]</p><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><!-- Resolución -->
+<div style="background-color: #f8fafc; border-left: 5px solid #0284c7; padding: 15px 18px; margin-bottom: 18px; border-radius: 0 6px 6px 0;">
+<h3 style="margin: 0 0 10px 0; color: #0369a1; font-size: 1.1em;">Resolución</h3>
+<div style="text-align: center; margin: 10px 0 0 0; padding: 12px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; overflow-x: auto;">\[ \lim_{x \to +\infty} \dfrac{2x + 1}{x} \cdot \dfrac{x}{x^2 + 1} = \lim_{x \to +\infty} \dfrac{2x + 1}{x} \cdot \lim_{x \to +\infty} \dfrac{x}{x^2 + 1} = 2 \cdot \lim_{x \to +\infty} \dfrac{x}{x^2 + 1} = 2 \cdot 0 = 0 \]</div>
+</div>
+<!-- Resultado final -->
+<div style="background-color: #f0f9ff; border: 2px solid #0284c7; padding: 12px 18px; border-radius: 8px; color: #0c4a6e; text-align: center;">
+<p style="margin: 0; font-weight: bold;">Por tanto, el valor del límite es \( \boldsymbol{0} \).</p>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx2a5nea-jb0x95e8d" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795983419313-b0bxtjw60" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1795983419313-b0bxtjw60&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><p>Determina el límite de las siguientes funciones:</p>
+<ol>
+<li>
+<p>\( \displaystyle \lim_{x \to \infty} \dfrac{2x^3 - 5x^2 - 20}{10x^2 - 5x - 2} \)</p>
+</li>
+<li>
+<p>\( \displaystyle \lim_{x \to \infty} \dfrac{2x^3 - 8x^2}{10x^3 - 5x^2 - 20} \)</p>
+</li>
+<li>
+<p>\( \displaystyle \lim_{x \to \infty} \dfrac{10x^3 - 20}{10x^4 - 5x^3 - 2x^2 + x + 1} \)</p>
+</li>
+</ol>
+<p>Observa el mayor exponente de cada una de las expresiones algebraicas que forman la fracción.</p><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><p style="margin: 0 0 14px 0;">Si observas el recuadro del principio de la página, puedes ver cómo se calculan los límites indicados:</p>
+<!-- Apartado 1 -->
+<div style="background-color: #f8fafc; border-left: 5px solid #0284c7; padding: 15px 18px; margin-bottom: 18px; border-radius: 0 6px 6px 0;">
+<h3 style="margin: 0 0 10px 0; color: #0369a1; font-size: 1.1em;">1. Grado del numerador mayor que el del denominador</h3>
+<p style="margin: 0 0 10px 0;">En este caso, el mayor exponente de la expresión algebraica que actúa como numerador es mayor que el mayor exponente de la expresión que actúa como denominador. Por lo tanto, el resultado del límite es \( +\infty \), es decir:</p>
+<div style="text-align: center; margin: 10px 0 0 0; padding: 12px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; overflow-x: auto;">\[ \lim_{x \to \infty} \dfrac{2x^3 - 5x^2 - 20}{10x^2 - 5x - 2} = \lim_{x \to \infty} \dfrac{2x^3}{10x^2} = +\infty \]</div>
+</div>
+<!-- Apartado 2 -->
+<div style="background-color: #f8fafc; border-left: 5px solid #0284c7; padding: 15px 18px; margin-bottom: 18px; border-radius: 0 6px 6px 0;">
+<h3 style="margin: 0 0 10px 0; color: #0369a1; font-size: 1.1em;">2. Grado del numerador igual al del denominador</h3>
+<p style="margin: 0 0 10px 0;">En el segundo caso, nos encontramos con que el mayor grado del numerador y del denominador son iguales. Por lo tanto:</p>
+<div style="text-align: center; margin: 10px 0 0 0; padding: 12px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; overflow-x: auto;">\[ \lim_{x \to \infty} \dfrac{2x^3 - 8x^2}{10x^3 - 5x^2 - 20} = \lim_{x \to \infty} \dfrac{2x^3}{10x^3} = \dfrac{2}{10} = \dfrac{1}{5} \]</div>
+</div>
+<!-- Apartado 3 -->
+<div style="background-color: #f8fafc; border-left: 5px solid #0284c7; padding: 15px 18px; margin-bottom: 0; border-radius: 0 6px 6px 0;">
+<h3 style="margin: 0 0 10px 0; color: #0369a1; font-size: 1.1em;">3. Grado del denominador mayor que el del numerador</h3>
+<p style="margin: 0 0 10px 0;">En el último caso, podemos observar que el grado del denominador es superior al del numerador. Entonces:</p>
+<div style="text-align: center; margin: 10px 0 0 0; padding: 12px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; overflow-x: auto;">\[ \lim_{x \to \infty} \dfrac{10x^3 - 20}{10x^4 - 5x^3 - 2x^2 + x + 1} = \lim_{x \to \infty} \dfrac{10x^3}{10x^4} = 0 \]</div>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx1y658s-vw4182twt" class="box caja-morada boton-morado">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_formulario.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Selecciona</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx1y658s-x54kve5re" class="idevice_node form" data-idevice-path="../idevices/form/" data-idevice-type="form" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx1y658s-x54kve5re&quot;,&quot;evaluation&quot;:false,&quot;evaluationID&quot;:&quot;&quot;,&quot;passScoreMode&quot;:&quot;global&quot;,&quot;passScoreCustom&quot;:5,&quot;repeatActivity&quot;:true,&quot;isScorm&quot;:0,&quot;textButtonScorm&quot;:&quot;Guardar la puntuación&quot;,&quot;weighted&quot;:100,&quot;msgs&quot;:{&quot;msgScoreScorm&quot;:&quot;La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.&quot;,&quot;msgYouScore&quot;:&quot;Tu puntuación es&quot;,&quot;msgEndGameScore&quot;:&quot;Comience la partida antes de guardar la puntuación.&quot;,&quot;msgScore&quot;:&quot;Puntuación&quot;,&quot;msgWeight&quot;:&quot;Peso&quot;,&quot;msgYouLastScore&quot;:&quot;La última puntuación guardada es&quot;,&quot;msgOnlySaveScore&quot;:&quot;¡Solo puede guardar la puntuación una vez!&quot;,&quot;msgOnlySave&quot;:&quot;Solo puede guardar una vez&quot;,&quot;msgOnlySaveAuto&quot;:&quot;Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.&quot;,&quot;msgSaveAuto&quot;:&quot;Su puntuación se guardará automáticamente después de cada pregunta.&quot;,&quot;msgSeveralScore&quot;:&quot;Puede guardar la puntuación tantas veces como quiera&quot;,&quot;msgPlaySeveralTimes&quot;:&quot;Puede realizar esta actividad cuantas veces quiera&quot;,&quot;msgActityComply&quot;:&quot;Ya ha realizado esta actividad.&quot;,&quot;msgUncompletedActivity&quot;:&quot;Actividad no completada&quot;,&quot;msgSuccessfulActivity&quot;:&quot;Actividad superada. Puntuación: %s&quot;,&quot;msgUnsuccessfulActivity&quot;:&quot;Actividad no superada. Puntuación: %s&quot;,&quot;msgPassScore&quot;:&quot;Puntuación mínima necesaria para aprobar esta actividad: %s&quot;,&quot;msgTypeGame&quot;:&quot;Formulario&quot;,&quot;msgStartGame&quot;:&quot;Pulsa aquí para empezar&quot;,&quot;msgTime&quot;:&quot;Tiempo por pregunta&quot;,&quot;msgSaveScore&quot;:&quot;Guardar la puntuación&quot;,&quot;msgResult&quot;:&quot;Resultado&quot;,&quot;msgCheck&quot;:&quot;Comprobar&quot;,&quot;msgReset&quot;:&quot;Reiniciar&quot;,&quot;msgShowAnswers&quot;:&quot;Mostrar respuestas&quot;,&quot;msgTestResultPass&quot;:&quot;¡Felicidades! Has pasado la prueba&quot;,&quot;msgTestResultNotPass&quot;:&quot;Lo siento. Has fallado la prueba&quot;,&quot;msgTrueFalseHelp&quot;:&quot;Di si la afirmación es verdadera o falsa&quot;,&quot;msgDropdownHelp&quot;:&quot;Elige la respuesta correcta entre las opciones propuestas&quot;,&quot;msgFillHelp&quot;:&quot;Rellena los espacios en blanco con la palabra apropiada&quot;,&quot;msgSingleSelectionHelp&quot;:&quot;Opción múltiple con solo una respuesta correcta&quot;,&quot;msgMultipleSelectionHelp&quot;:&quot;Opción múltiple con varias respuestas correctas&quot;,&quot;msgPlayStart&quot;:&quot;Pulsa aquí para empezar&quot;,&quot;msgTrue&quot;:&quot;Verdadero&quot;,&quot;msgFalse&quot;:&quot;Falso&quot;,&quot;msgNext&quot;:&quot;Siguiente&quot;,&quot;msgPrevious&quot;:&quot;Anterior&quot;,&quot;msgSuggestion&quot;:&quot;Sugerencia&quot;,&quot;msgOk&quot;:&quot;Correcto&quot;,&quot;msgKO&quot;:&quot;Incorrecto&quot;,&quot;msgHide&quot;:&quot;Ocultar&quot;},&quot;id&quot;:&quot;idevice-mx1y658s-x54kve5re&quot;,&quot;questionsRandom&quot;:false,&quot;percentageQuestions&quot;:&quot;100&quot;,&quot;time&quot;:&quot;0&quot;,&quot;eXeFormInstructions&quot;:&quot;&lt;p&gt;Indica el límite:&lt;/p&gt;&quot;,&quot;questionsData&quot;:[{&quot;id&quot;:&quot;1795983920855-A9SZ3&quot;,&quot;activityType&quot;:&quot;selection&quot;,&quot;baseText&quot;:&quot;&lt;p&gt;  \\[\\lim\\limits_{x \\to +\\infty} \\dfrac{6x^3-5x^2-20}{x^3-5x-2}\\]&lt;/p&gt;&quot;,&quot;feedbackRight&quot;:&quot;&quot;,&quot;feedbackWrong&quot;:&quot;&quot;,&quot;suggestion&quot;:&quot;Recuerda que el coeficiente de \\(x^n\\) es \\(1\\)&quot;,&quot;wrongAnswersValue&quot;:&quot;&quot;,&quot;selectionType&quot;:&quot;single&quot;,&quot;answers&quot;:[{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(1\\)&quot;},{&quot;0&quot;:true,&quot;1&quot;:&quot;\\(6\\)&quot;},{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(0\\)&quot;},{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(+\\infty\\)&quot;}],&quot;answer&quot;:&quot;1&quot;,&quot;capitalization&quot;:false,&quot;strict&quot;:false,&quot;order&quot;:0,&quot;customScore&quot;:1,&quot;time&quot;:0}],&quot;addBtnAnswers&quot;:true,&quot;eXeIdeviceTextAfter&quot;:&quot;&quot;,&quot;showSlider&quot;:false}" data-idevice-template="form.html">
+<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-mx1y658s-x54kve5re" data-evaluationb="false" data-evaluationid=""></div>
+            <div id="frmMainContainer-idevice-mx1y658s-x54kve5re" class="form-IDevice" data-id="idevice-mx1y658s-x54kve5re">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Indica el límite:</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-mx1y658s-x54kve5re">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-mx1y658s-x54kve5re" style="display:none;">
+                      <button  id="frmStartGame-idevice-mx1y658s-x54kve5re" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-mx1y658s-x54kve5re" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-mx1y658s-x54kve5re" > </div>
+                        <div id="frmCover-idevice-mx1y658s-x54kve5re" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-mx1y658s-x54kve5re" class="form-results-container inline">
+                        <div id="form-score-idevice-mx1y658s-x54kve5re" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-mx1y658s-x54kve5re" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-mx1y658s-x54kve5re" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="idevice-mx1y658s-x54kve5re" />
+                        <input id="form-button-reset-idevice-mx1y658s-x54kve5re" type="button" value="Reiniciar"
+                            data-id="idevice-mx1y658s-x54kve5re" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-mx1y658s-x54kve5re" class="btn btn-primary" type="button" value="Mostrar respuestas"
+                            data-id="idevice-mx1y658s-x54kve5re" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>
+</div>
+</div>
+</article><article id="block-mx1y658s-mjp819c9y" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_udl_eng_aprenderaprender.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Expresiones con radicales</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx1y658s-7pjhvg4ts" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx1y658s-7pjhvg4ts&quot;}">
+<div class="exe-text-template">
+    <p>Obviamente, los polinomios son las expresiones algebraicas más sencillas para calcular límites ¿Qué ocurrirá si introducimos expresiones radicales?</p>
+<table border="0" cellpadding="10" style="width: 100%; background-color: #bfedd2;">
+<tbody>
+<tr>
+<td style="width: 100%;">
+<p>En los límites en los que aparezcan <strong><span style="color: #007632;">expresiones radicales</span>,</strong> tendremos en cuenta que</p>
+<p style="text-align: center;"><strong><span style="color: #007632;"> \(\Large{\boldsymbol{\sqrt[p]{a x^n + \dots}}}\) se comporta como \(\Large{\boldsymbol{\sqrt[p]{a} \cdot x^{\frac{n}{p}}}}\)</span></strong></p>
+<p>Ahora, simplemente aplicamos de nuevo la regla de los límites de cocientes de polinomios.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</article><article id="block-mx2asx1c-zsa9gdfc1" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795984504895-wwza48k0m" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1795984504895-wwza48k0m&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><p>Calcula los siguientes límites cuando \( x \) tiende a \( +\infty \):</p>
+<ol style="margin: 0; padding-left: 22px;">
+<li style="margin-bottom: 14px;">
+<p>\( \displaystyle \lim_{x \to +\infty} \dfrac{10x + 1}{\sqrt{4x^2 + 10x - 4}} \)</p>
+</li>
+<li style="margin-bottom: 0;">
+<p>\( \displaystyle \lim_{x \to +\infty} \dfrac{\sqrt{5x^3 + 2x + 3x + 3}}{3x^2 - 4x - 20} \)</p>
+</li>
+</ol><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><p style="margin: 0 0 14px 0;">Utilizaremos el enunciado indicado en el recuadro del principio de la página:</p>
+<!-- Apartado 1 -->
+<div style="background-color: #f8fafc; border-left: 5px solid #0284c7; padding: 15px 18px; margin-bottom: 18px; border-radius: 0 6px 6px 0;">
+<h3 style="margin: 0 0 10px 0; color: #0369a1; font-size: 1.1em;">1. Primer límite</h3>
+<div style="text-align: center; margin: 10px 0 0 0; padding: 12px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; overflow-x: auto;">\[ \lim_{x \to +\infty} \dfrac{10x + 1}{\sqrt{4x^2 + 10x - 4}} = \lim_{x \to +\infty} \dfrac{10x}{\sqrt{4x^2}} = \lim_{x \to +\infty} \dfrac{10x}{2x} = \dfrac{10}{2} = 5 \]</div>
+</div>
+<!-- Apartado 2 -->
+<div style="background-color: #f8fafc; border-left: 5px solid #0284c7; padding: 15px 18px; margin-bottom: 0; border-radius: 0 6px 6px 0;">
+<h3 style="margin: 0 0 10px 0; color: #0369a1; font-size: 1.1em;">2. Segundo límite</h3>
+<div style="text-align: center; margin: 10px 0 12px 0; padding: 12px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 6px; overflow-x: auto;">\[ \lim_{x \to +\infty} \dfrac{\sqrt{5x^3 + 2x + 3x + 3}}{3x^2 - 4x - 20} = \lim_{x \to +\infty} \dfrac{\sqrt{5x^3}}{3x^2} = \lim_{x \to +\infty} \dfrac{\sqrt{5}\,x^{3/2}}{3x^2} = 0 \]</div>
+<p style="margin: 0;">El límite es \( 0 \) al ser el exponente del numerador menor que el del denominador.</p>
+</div></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx2axkzc-wbhc48x69" class="box caja-morada boton-morado">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_formulario.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Selecciona</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx2axkzc-cl8aa2kai" class="idevice_node form" data-idevice-path="../idevices/form/" data-idevice-type="form" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx2axkzc-cl8aa2kai&quot;,&quot;evaluation&quot;:false,&quot;evaluationID&quot;:&quot;&quot;,&quot;passScoreMode&quot;:&quot;global&quot;,&quot;passScoreCustom&quot;:5,&quot;repeatActivity&quot;:true,&quot;isScorm&quot;:0,&quot;textButtonScorm&quot;:&quot;Guardar la puntuación&quot;,&quot;weighted&quot;:100,&quot;msgs&quot;:{&quot;msgScoreScorm&quot;:&quot;La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.&quot;,&quot;msgYouScore&quot;:&quot;Tu puntuación es&quot;,&quot;msgEndGameScore&quot;:&quot;Comience la partida antes de guardar la puntuación.&quot;,&quot;msgScore&quot;:&quot;Puntuación&quot;,&quot;msgWeight&quot;:&quot;Peso&quot;,&quot;msgYouLastScore&quot;:&quot;La última puntuación guardada es&quot;,&quot;msgOnlySaveScore&quot;:&quot;¡Solo puede guardar la puntuación una vez!&quot;,&quot;msgOnlySave&quot;:&quot;Solo puede guardar una vez&quot;,&quot;msgOnlySaveAuto&quot;:&quot;Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.&quot;,&quot;msgSaveAuto&quot;:&quot;Su puntuación se guardará automáticamente después de cada pregunta.&quot;,&quot;msgSeveralScore&quot;:&quot;Puede guardar la puntuación tantas veces como quiera&quot;,&quot;msgPlaySeveralTimes&quot;:&quot;Puede realizar esta actividad cuantas veces quiera&quot;,&quot;msgActityComply&quot;:&quot;Ya ha realizado esta actividad.&quot;,&quot;msgUncompletedActivity&quot;:&quot;Actividad no completada&quot;,&quot;msgSuccessfulActivity&quot;:&quot;Actividad superada. Puntuación: %s&quot;,&quot;msgUnsuccessfulActivity&quot;:&quot;Actividad no superada. Puntuación: %s&quot;,&quot;msgPassScore&quot;:&quot;Puntuación mínima necesaria para aprobar esta actividad: %s&quot;,&quot;msgTypeGame&quot;:&quot;Formulario&quot;,&quot;msgStartGame&quot;:&quot;Pulsa aquí para empezar&quot;,&quot;msgTime&quot;:&quot;Tiempo por pregunta&quot;,&quot;msgSaveScore&quot;:&quot;Guardar la puntuación&quot;,&quot;msgResult&quot;:&quot;Resultado&quot;,&quot;msgCheck&quot;:&quot;Comprobar&quot;,&quot;msgReset&quot;:&quot;Reiniciar&quot;,&quot;msgShowAnswers&quot;:&quot;Mostrar respuestas&quot;,&quot;msgTestResultPass&quot;:&quot;¡Felicidades! Has pasado la prueba&quot;,&quot;msgTestResultNotPass&quot;:&quot;Lo siento. Has fallado la prueba&quot;,&quot;msgTrueFalseHelp&quot;:&quot;Di si la afirmación es verdadera o falsa&quot;,&quot;msgDropdownHelp&quot;:&quot;Elige la respuesta correcta entre las opciones propuestas&quot;,&quot;msgFillHelp&quot;:&quot;Rellena los espacios en blanco con la palabra apropiada&quot;,&quot;msgSingleSelectionHelp&quot;:&quot;Opción múltiple con solo una respuesta correcta&quot;,&quot;msgMultipleSelectionHelp&quot;:&quot;Opción múltiple con varias respuestas correctas&quot;,&quot;msgPlayStart&quot;:&quot;Pulsa aquí para empezar&quot;,&quot;msgTrue&quot;:&quot;Verdadero&quot;,&quot;msgFalse&quot;:&quot;Falso&quot;,&quot;msgNext&quot;:&quot;Siguiente&quot;,&quot;msgPrevious&quot;:&quot;Anterior&quot;,&quot;msgSuggestion&quot;:&quot;Sugerencia&quot;,&quot;msgOk&quot;:&quot;Correcto&quot;,&quot;msgKO&quot;:&quot;Incorrecto&quot;,&quot;msgHide&quot;:&quot;Ocultar&quot;},&quot;id&quot;:&quot;idevice-mx2axkzc-cl8aa2kai&quot;,&quot;questionsRandom&quot;:false,&quot;percentageQuestions&quot;:&quot;100&quot;,&quot;time&quot;:&quot;0&quot;,&quot;eXeFormInstructions&quot;:&quot;&lt;p&gt;Calcula el límite:&lt;/p&gt;&quot;,&quot;questionsData&quot;:[{&quot;id&quot;:&quot;1795983920855-A9SZ3&quot;,&quot;activityType&quot;:&quot;selection&quot;,&quot;baseText&quot;:&quot;&lt;p&gt;  \\[\\lim\\limits_{x \\to +\\infty} \\dfrac{2x-3}{1+\\sqrt{x}}\\]&lt;/p&gt;&quot;,&quot;feedbackRight&quot;:&quot;&quot;,&quot;feedbackWrong&quot;:&quot;&quot;,&quot;suggestion&quot;:&quot;&quot;,&quot;wrongAnswersValue&quot;:&quot;&quot;,&quot;selectionType&quot;:&quot;single&quot;,&quot;answers&quot;:[{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(0\\)&quot;},{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(1\\)&quot;},{&quot;0&quot;:false,&quot;1&quot;:&quot;\\(-3\\)&quot;},{&quot;0&quot;:true,&quot;1&quot;:&quot;\\(+\\infty\\)&quot;}],&quot;answer&quot;:&quot;1&quot;,&quot;capitalization&quot;:false,&quot;strict&quot;:false,&quot;order&quot;:0,&quot;customScore&quot;:1,&quot;time&quot;:0}],&quot;addBtnAnswers&quot;:true,&quot;eXeIdeviceTextAfter&quot;:&quot;&quot;,&quot;showSlider&quot;:false}" data-idevice-template="form.html">
+<div class="exe-form-container">
+  <div class="game-evaluation-ids js-hidden" data-id="idevice-mx2axkzc-cl8aa2kai" data-evaluationb="false" data-evaluationid=""></div>
+            <div id="frmMainContainer-idevice-mx2axkzc-cl8aa2kai" class="form-IDevice" data-id="idevice-mx2axkzc-cl8aa2kai">
+                <div class="form-Data js-hidden">{}</div>
+                <div class="form-instructions"><p>Calcula el límite:</p></div>
+                <div class="FRMP-GameScoreBoard" style="display:none;">
+                    <div>
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <span id="frmPTime-idevice-mx2axkzc-cl8aa2kai">00:00</span>
+                    </div>
+                </div>
+                <div class="FRMP-StartGame" id="frmStartGameDiv-idevice-mx2axkzc-cl8aa2kai" style="display:none;">
+                      <button  id="frmStartGame-idevice-mx2axkzc-cl8aa2kai" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="form-body" id="frmBody-idevice-mx2axkzc-cl8aa2kai" style="display:block;">
+                    <div class="FRMP-Questions">
+                        <div id="form-questions-idevice-mx2axkzc-cl8aa2kai" > </div>
+                        <div id="frmCover-idevice-mx2axkzc-cl8aa2kai" class="FRMP-Cover"> </div>
+                    </div>
+                    <div id="resultsContainer-idevice-mx2axkzc-cl8aa2kai" class="form-results-container inline">
+                        <div id="form-score-idevice-mx2axkzc-cl8aa2kai" class="score-text">Puntuación.</div>
+                        <div id="form-result-test-idevice-mx2axkzc-cl8aa2kai" class="score-text phrase-score"></div>
+                    </div>
+                    <div class="form-buttons-container inline">
+                        <input id="form-button-check-idevice-mx2axkzc-cl8aa2kai" class="btn btn-primary" type="button" value="Comprobar"
+                            data-id="idevice-mx2axkzc-cl8aa2kai" />
+                        <input id="form-button-reset-idevice-mx2axkzc-cl8aa2kai" type="button" value="Reiniciar"
+                            data-id="idevice-mx2axkzc-cl8aa2kai" class="btn btn-primary"  style="display:none" />
+                        <input id="form-button-show-answers-idevice-mx2axkzc-cl8aa2kai" class="btn btn-primary" type="button" value="Mostrar respuestas"
+                            data-id="idevice-mx2axkzc-cl8aa2kai" style="display: " />
+
+                    </div>
+                </div>
+                <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+                
+            </div>
+            <div class="questionsMedia" style="display:none"></div>
+            
+</div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/ejercicios-2.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/ejercicios-3.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>
